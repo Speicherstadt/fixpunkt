@@ -13,5 +13,6 @@
     "^crates/server/src/compute/",
     "^crates/server/src/billing/"
   ],
+  "sicherheit": [],
   "grosseDateien": ".checks/large-files.txt"
 }
