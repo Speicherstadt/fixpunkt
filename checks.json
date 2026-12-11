@@ -16,5 +16,10 @@
     "aliases": {
       "@/": "ui/src/"
     }
+  },
+  "let": {
+    "include": ["ui/**/*.{ts,tsx,js}"],
+    "exclude": ["**/*.test.*", "**/*.gen.ts", "**/paraglide/**", "ui/src/test-setup.ts"],
+    "requireList": true
   }
 }

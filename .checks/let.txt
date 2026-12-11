@@ -1,0 +1,39 @@
+# `let` declarations from before the check, per file with their count (checks let,
+# firsttris/workflows). The count may only go down; `checks let --clean` lowers it.
+1 ui/public/theme.js let choice
+1 ui/src/components/site/billing-layers.tsx let nextKey
+1 ui/src/components/view/profile-chart.tsx let current
+1 ui/src/components/view/terrain-3d.tsx let frame
+1 ui/src/components/view/terrain-3d.tsx let material
+1 ui/src/components/view/terrain-3d.tsx let renderer
+1 ui/src/lib/api.ts let csrf
+1 ui/src/lib/format.ts let unit
+1 ui/src/lib/format.ts let value
+1 ui/src/lib/odm.ts let sent
+1 ui/src/lib/view/colors.ts let c
+1 ui/src/lib/view/colors.ts let i
+1 ui/src/lib/view/colors.ts let r
+1 ui/src/lib/view/geometry.ts let area3d
+1 ui/src/lib/view/geometry.ts let c
+1 ui/src/lib/view/geometry.ts let hi
+3 ui/src/lib/view/geometry.ts let i
+1 ui/src/lib/view/geometry.ts let i, j
+1 ui/src/lib/view/geometry.ts let inside
+1 ui/src/lib/view/geometry.ts let k
+1 ui/src/lib/view/geometry.ts let l3
+1 ui/src/lib/view/geometry.ts let lo
+1 ui/src/lib/view/geometry.ts let r
+1 ui/src/lib/view/geometry.ts let s
+1 ui/src/lib/view/geometry.ts let station
+1 ui/src/lib/view/grid.ts let hi
+1 ui/src/lib/view/grid.ts let lo
+3 ui/src/lib/view/mesh.ts let c
+3 ui/src/lib/view/mesh.ts let r
+1 ui/src/lib/view/mesh.ts let zMax
+1 ui/src/lib/view/mesh.ts let zMin
+1 ui/src/lib/view/points.ts let [minX, maxX, minY, maxY, maxZ]
+1 ui/src/lib/view/points.ts let c
+3 ui/src/lib/view/points.ts let i
+1 ui/src/lib/view/points.ts let sum
+1 ui/src/lib/webauthn.ts let bin
+1 ui/src/lib/webauthn.ts let i
