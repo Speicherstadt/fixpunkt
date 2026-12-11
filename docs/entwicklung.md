@@ -57,9 +57,9 @@ Abweichungen und warum:
 
 Clean Code, funktional: klare Namen, kleine Funktionen, Abhängigkeiten übergeben, keine Duplikate; reine Funktionen,
 Seiteneffekte an den Rändern, Fehler als Werte. Eine Datei macht eine Sache: ab ~400 Zeilen teilen, Funktionen ab
-~80 Zeilen. Kein `let` im Produktionscode (Tests ausgenommen): zuerst eine Funktion extrahieren, die den Wert
-zurückgibt, sonst `const` mit Ausdrücken, `map`/`filter`/`reduce` oder `Array.from`; Mutation über Umwege, etwa ein
-leeres `{} as …`, das später `Object.assign` oder Zuweisungen füllen, ersetzt `const` nicht.
+~80 Zeilen. Kein `let` im TypeScript und JavaScript der UI (Tests ausgenommen): zuerst eine Funktion extrahieren,
+die den Wert zurückgibt, sonst `const` mit Ausdrücken, `map`/`filter`/`reduce` oder `Array.from`; Mutation über
+Umwege, etwa ein leeres `{} as …`, das später `Object.assign` oder Zuweisungen füllen, ersetzt `const` nicht.
 
 **Oberfläche:** Gestaltung wie Kontext und Belegt: Zink-Tokens als CSS-Variablen (`ui/src/styles.css`), Geist,
 eigene Komponenten im shadcn/ui-Stil auf Radix mit `cva` (`ui/src/components/ui`), lucide mit einer Linienstärke,
