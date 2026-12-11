@@ -18,6 +18,8 @@ Die Doku liegt in `docs/` (<https://speicherstadt.github.io/fixpunkt/>), gebaut 
 
 ## Skills
 
+Weitere aus der Werkbank: `funde-sichten` (ob aus einem Nebenfund ein Issue wird).
+
 Weitere aus der Werkbank: `sicherheit-pruefen` (Lücken mit Angriffstest belegen, parallel zu `tdd-review` oder als Audit).
 
 Die Schritte für wiederkehrende Aufgaben stehen in [`.agents/skills`](.agents/skills); jeder Agent folgt denselben
