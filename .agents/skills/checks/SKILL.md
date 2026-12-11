@@ -13,7 +13,7 @@ bun install --frozen-lockfile
 cargo fmt --all --check
 cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace
-bun run lint           # Biome, dann checks (checks.json): Dateigröße, Seiten im axe-Test, Texte de/en, Importkreise
+bun run lint           # Biome, dann checks (checks.json): Dateigröße, Seiten im axe-Test, Texte de/en, Importkreise, `let`
 bun run typecheck      # ui und e2e
 bun run test           # Vitest in ui/
 bun run build          # UI nach ui/dist; der Server bettet sie ein

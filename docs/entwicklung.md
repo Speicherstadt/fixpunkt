@@ -30,7 +30,8 @@ zensical build --strict   # wenn docs/ oder mkdocs.yml geändert
 
 `bun run lint` führt nach Biome auch [`checks`](https://github.com/firsttris/workflows#checks) aus (Einstellungen in
 `checks.json`): Dateien über 400 Zeilen, Seiten, die `e2e/accessibility.spec.ts` nicht öffnet, und die Texte der
-Oberfläche (beide Sprachen vollständig, alle genutzt, keiner im Code) und Kreise von Importen zwischen Modulen. Was es schon vorher gab, steht in `.checks/`;
+Oberfläche (beide Sprachen vollständig, alle genutzt, keiner im Code), Kreise von Importen zwischen Modulen und `let`
+in der UI außerhalb der Tests. Was es schon vorher gab, steht in `.checks/`;
 neue oder gewachsene lange Funktionen meldet im Pull Request [„PR-Regeln“](mitwirken.md#automatische-pruefungen).
 
 Der GAEB-Export wird gegen das offizielle Schema geprüft, sobald `GAEB_X31_XSD` darauf zeigt (braucht `xmllint`;
@@ -56,7 +57,9 @@ Abweichungen und warum:
 
 Clean Code, funktional: klare Namen, kleine Funktionen, Abhängigkeiten übergeben, keine Duplikate; reine Funktionen,
 Seiteneffekte an den Rändern, Fehler als Werte. Eine Datei macht eine Sache: ab ~400 Zeilen teilen, Funktionen ab
-~80 Zeilen.
+~80 Zeilen. Kein `let` im Produktionscode (Tests ausgenommen): zuerst eine Funktion extrahieren, die den Wert
+zurückgibt, sonst `const` mit Ausdrücken, `map`/`filter`/`reduce` oder `Array.from`; Mutation über Umwege, etwa ein
+leeres `{} as …`, das später `Object.assign` oder Zuweisungen füllen, ersetzt `const` nicht.
 
 **Oberfläche:** Gestaltung wie Kontext und Belegt: Zink-Tokens als CSS-Variablen (`ui/src/styles.css`), Geist,
 eigene Komponenten im shadcn/ui-Stil auf Radix mit `cva` (`ui/src/components/ui`), lucide mit einer Linienstärke,
