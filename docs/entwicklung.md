@@ -83,8 +83,10 @@ pip install -r requirements-docs.txt
 zensical serve                    # Doku unter http://localhost:8000
 ```
 
-In GitHub: **Actions → Update screenshots → Run workflow** nimmt die Bilder auf und committet, was sich geändert
-hat. Das Vorschaubild des PDF-Berichts (`screenshot-pdf.png`) rendert `pdftoppm` aus poppler-utils; fehlt es
+In GitHub nimmt **Update screenshots** die Bilder nach jedem erfolgreichen Release auf, wenn sich seit den letzten
+Bildern etwas geändert hat, das sie zeigen (`ui/`, `crates/`, die Testdaten und Aufnahmen in `e2e/`), und committet,
+was sich geändert hat; danach baut **Docs** die Seite neu. Zwischendurch: **Actions → Update screenshots → Run
+workflow** (macht immer Bilder). Das Vorschaubild des PDF-Berichts (`screenshot-pdf.png`) rendert `pdftoppm` aus poppler-utils; fehlt es
 lokal, bleibt das alte Bild. Ohne passenden Playwright-Browser: `PW_CHROMIUM_PATH=/pfad/zu/chrome bun run docs:screenshots`. Die Doku baut [Zensical](https://zensical.org/) bei jedem Push auf `main` nach GitHub Pages.
 
 ## Release
