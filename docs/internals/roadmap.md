@@ -1,7 +1,8 @@
 # Roadmap
 
 Was fertig ist, steht im [Funktionsumfang](../funktionen.md). Hier: was als Nächstes kommt, ungefähr in dieser
-Reihenfolge. Welche Geräte dafür nötig sind, steht unter [Geräte](../geraete.md).
+Reihenfolge. Drohne, Server und Rover stehen unter
+[Geräte](../geraete.md), was die App zusätzlich braucht [unten](#geräte-für-die-ios-app).
 
 ## Fertig: Web und Drohne
 

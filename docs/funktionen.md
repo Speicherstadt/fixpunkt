@@ -7,6 +7,7 @@ description: >-
 # Funktionsumfang
 
 Alles, was Fixpunkt heute kann, auf einer Seite – mit Verweis auf die ausführliche Beschreibung.
+Geplantes steht in der [Roadmap auf GitHub](https://github.com/Speicherstadt/fixpunkt/blob/main/docs/internals/roadmap.md).
 
 ## Daten hereinholen
 
@@ -45,7 +46,7 @@ Alles, was Fixpunkt heute kann, auf einer Seite – mit Verweis auf die ausführ
 - **Zeitreihe** über die ganze Bauphase
 - **Massenziele** je Bereich: Material, Soll-Menge, erledigt und offen
 - **Lagerbestand** je Material aus den Haufwerken, mit Änderung und Verlauf über die Befliegungen
-  ([Material und Massenziel](aushub.md#material-und-massenziel))
+  ([Halde als Lager](aushub.md#halde-als-lager))
 
 ## Abrechnung
 

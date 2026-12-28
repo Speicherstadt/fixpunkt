@@ -1,10 +1,10 @@
 ---
-title: "Dokumentation: Einstieg nach Aufgaben"
+title: "Doku: Einstieg nach Aufgaben"
 description: >-
   Der Einstieg in die Doku von Fixpunkt: installieren, Flüge aufnehmen, Aushub und Haufwerke auswerten, abrechnen und betreiben.
 ---
 
-# Dokumentation
+# Doku
 
 Den Rundgang in Bildern gibt die [Startseite](index.md). Hier findest du den Einstieg je Aufgabe.
 

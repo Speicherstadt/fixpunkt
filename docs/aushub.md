@@ -16,6 +16,10 @@ Der Ablauf für eine Baugrube: **Urgelände fliegen → Aushub fliegen → beide
 Im Reiter **Aufnahmen** nimmt **Aufnahme hochladen** eine oder mehrere Dateien: Punktwolken (LAS, LAZ, E57, XYZ, CSV, TXT, PTS) oder
 Höhenmodelle (GeoTIFF, ASC). Der Name der Aufnahme kommt aus dem Dateinamen.
 
+> [!TIP]
+> Aus OpenDroneMap: die georeferenzierte Punktwolke `odm_georeferencing/odm_georeferenced_model.laz` oder das
+> Geländemodell `odm_dem/dtm.tif`. Mehr unter [Daten vorbereiten](daten.md).
+
 ### Flugdatum eintragen
 
 Als Datum gilt zunächst der Zeitpunkt des Hochladens. Zeitreihe, Überblick, Vorauswahl der Berechnung und die
@@ -33,10 +37,6 @@ Lädst du einen Flug erst später hoch, trag in der Spalte **Aufnahme vom** das 
 - **Prüfung:** Fixpunkt prüft jede Datei im Hintergrund: Status **Wird geprüft**, dann **Bereit** mit Anzahl der Punkte.
 - **Fehler:** Eine Datei, die sich nicht lesen lässt, steht auf **Fehlgeschlagen** mit dem Grund.
 - **Live:** Die Liste aktualisiert sich von selbst, auch für alle anderen, die die Baustelle gerade offen haben.
-
-> [!TIP]
-> Aus OpenDroneMap: die georeferenzierte Punktwolke `odm_georeferencing/odm_georeferenced_model.laz` oder das
-> Geländemodell `odm_dem/dtm.tif`. Mehr unter [Daten vorbereiten](daten.md).
 
 ## 2. Abrechnungsgrenzen
 

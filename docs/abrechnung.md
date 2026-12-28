@@ -1,7 +1,7 @@
 ---
 title: "Aufmaß, Lieferscheine und GAEB X31"
 description: >-
-  Aus gemessenen Mengen wird die Rechnung: Aufmaß je Zeitraum mit Preisen, Lieferscheinen, GAEB X31 und Freigabe per Link.
+  Aufmaß je Zeitraum aus den gemessenen Mengen: mit Preisen, Lieferscheinen, GAEB X31 und Freigabe durch den Auftraggeber per Link.
 ---
 
 # Abrechnung
@@ -141,14 +141,17 @@ bei öffentlichen Auftraggebern üblich.
 - **Je LV-Position** steht die Menge in der Einheit des Preises (m³ fest, m³ lose oder t).
 - **Zusammenfassung:** Bereiche oder Schichten mit derselben LV-Position werden addiert. Bereiche ohne LV-Position fehlen in der Datei.
 - **Gliederung:** Alle LV-Positionen müssen derselben Gliederung der Ordnungszahl folgen.
+- **Keine Rechenansätze:** Die Datei enthält je Position die Gesamtmenge, keine Rechenansätze nach REB-VB 23.003.
 - **Knopf:** Er erscheint, sobald es LV-Positionen gibt und sich jede Menge in ihre Preiseinheit umrechnen lässt.
 
-??? note "Gliederung der Ordnungszahl, Rechenansätze und Schema"
+**Schema:** Jede erzeugte Datei entspricht dem offiziellen Schema `GAEB_DA_XML_31_3.3_2023-01.xsd`; die CI prüft den
+Export gegen das Schema von [gaeb.de](https://www.gaeb.de).
+
+??? note "Aufbau der Ordnungszahl und warum die Gesamtmenge genügt"
     - **Gliederung:** Sie ergibt sich aus den LV-Positionen, z. B. `02.01.0010` → zwei Stufen mit je 2 Stellen und eine Position mit 4 Stellen.
-    - **Gesamtmenge:** Fixpunkt überträgt je Position die Gesamtmenge, keine Rechenansätze nach REB-VB 23.003. Die Menge stammt aus dem Vergleich zweier Geländemodelle.
+    - **Gesamtmenge:** Die Menge stammt aus dem Vergleich zweier Geländemodelle.
     - **Erlaubt:** Die Fachdokumentation lässt das ausdrücklich zu (GAEB DA XML 3.3, Ausgabe 2023-01, Kapitel 7.3).
     - **Nachweis:** Wie die Menge entstand, zeigt das Aufmaßblatt (PDF).
-    - **Schema:** Jede erzeugte Datei entspricht dem offiziellen Schema `GAEB_DA_XML_31_3.3_2023-01.xsd` von [gaeb.de](https://www.gaeb.de).
 
 ## 5. Freigabe durch den Auftraggeber
 

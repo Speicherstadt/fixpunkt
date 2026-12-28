@@ -53,9 +53,7 @@ Ist die VOB/B vereinbart (bei Aufträgen öffentlicher Auftraggeber die Regel, u
   lassen.
 
 Die **VOB/C** regelt die Abrechnung je Gewerk, für Erdarbeiten die **DIN 18300** (mit den allgemeinen Regeln der
-**DIN 18299**), jeweils Abschnitt 5 „Abrechnung“.
-
-Danach wird die Leistung aus Zeichnungen ermittelt, wo die
+**DIN 18299**), jeweils Abschnitt 5 „Abrechnung“. Danach wird die Leistung aus Zeichnungen ermittelt, wo die
 Ausführung ihnen entspricht, sonst **aufgemessen**; Aushub wird in der Regel nach Raummaß im Abtrag, also im
 gewachsenen Zustand, abgerechnet.
 

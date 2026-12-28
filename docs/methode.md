@@ -1,7 +1,7 @@
 ---
 title: "Methode und Genauigkeit der Massen"
 description: >-
-  Wie Fixpunkt Mengen rechnet: Rastermethode, Bodenfilter, Lücken und Soll/Ist, wie genau das Ergebnis ist und wogegen es getestet wird.
+  Wie Fixpunkt Mengen rechnet: Rastermethode, Bodenfilter, Lücken und Soll/Ist, wovon die Genauigkeit abhängt und wogegen es getestet wird.
 ---
 
 # Methode und Genauigkeit

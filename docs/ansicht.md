@@ -1,7 +1,7 @@
 ---
 title: "2D- und 3D-Ansicht, Messen"
 description: >-
-  Höhenbild, Orthofoto und 3D jeder Aufnahme ansehen, Strecken, Flächen und Profile messen und Abrechnungsbereiche im Browser zeichnen.
+  Höhenbild, Orthofoto und 3D ansehen, Strecken, Flächen und Profile messen und Abrechnungsbereiche im Browser zeichnen.
 ---
 
 # Ansicht und Messen
@@ -97,8 +97,8 @@ Geländes. So siehst du, was der Bodenfilter herausrechnet: Bagger, Container un
 Gelände.
 
 - **Farbe:** aus der Datei (Drohnen-Punktwolken aus ODM, farbige LAS/LAZ, E57 mit RGB), sonst nach Höhe eingefärbt.
-- **Intensität:** Hat die Datei eine (Laserscanner: LAS, E57, PTS), schaltet **Färbung** zwischen Farbe, Intensität und Höhe um.
-- **Scans ohne Kamera:** Die Intensität (grau, die hellsten und dunkelsten 2 % abgeschnitten) zeigt Markierungen, Kanten und Material oft besser als die Höhe.
+- **Intensität:** Hat die Datei eine (Laserscanner: LAS, E57, PTS), schaltet **Färbung** zwischen Farbe, Intensität (grau, die hellsten und dunkelsten 2 % abgeschnitten) und Höhe um.
+- **Scans ohne Kamera:** Die Intensität zeigt Markierungen, Kanten und Material oft besser als die Höhe.
 - **Große Wolken** zeigt die Ansicht gleichmäßig ausgedünnt mit höchstens einer Million Punkten.
 
 ![Punktwolke der Baugrube in Farbe: Schotter, dunklere Grubensohle, der Bagger gelb über dem Gelände](screenshot-punktwolke.png){ width="982" height="591" loading="lazy" }

@@ -4,7 +4,7 @@ description: >-
   Zwangspunkte gegen das Gelände prüfen, Leitungen nachzeichnen, Fotos und Notizen verorten und alles als PDF-Bericht oder DXF weitergeben.
 ---
 
-# Dokumentation
+# Baustelle dokumentieren
 
 Im Reiter **Dokumentation** einer Baustelle stehen die [Pläne](plaene.md) und darunter, was neben den Massen
 festgehalten werden muss: Zwangspunkte, Leitungen, Fotos und Notizen. Alles mit Lage erscheint auch in der [Ansicht](ansicht.md) –

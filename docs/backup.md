@@ -1,7 +1,7 @@
 ---
 title: "Backup und Updates"
 description: >-
-  Datenverzeichnis sichern, wiederherstellen und Fixpunkt aktualisieren, als Container oder als Programmdatei, ohne Daten zu verlieren.
+  Das Datenverzeichnis sichern, wiederherstellen und Fixpunkt aktualisieren, als Container oder als Programmdatei.
 ---
 
 # Backup und Updates

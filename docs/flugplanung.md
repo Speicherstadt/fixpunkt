@@ -1,7 +1,7 @@
 ---
 title: "Kartierflug planen für DJI Pilot 2"
 description: >-
-  Aus einem Abrechnungsbereich entstehen Flugbahnen mit Bodenauflösung und Überlappung, als KMZ für DJI Pilot 2 auf der Matrice 4E.
+  Aus einem Abrechnungsbereich entstehen Flugbahnen mit Bodenauflösung und Überlappung, als KMZ für DJI Pilot 2 auf der Matrice 4E oder Mavic 3 Enterprise.
 ---
 
 # Flugplanung

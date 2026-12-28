@@ -19,7 +19,7 @@ Vor jedem Push dieselben Prüfungen wie in der CI; die Befehle stehen im Skill [
   Der erwartete Wert kommt aus einer Quelle, die unabhängig vom Code ist, etwa einem Beispiel aus der Norm oder einem von Hand gerechneten Fall; ein Test, der ihn genauso berechnet wie der Code, kann nie fehlschlagen.
 - **Die Doku in `docs/`**, die das Verhalten beschreibt, im selben Pull Request, kurz und für Menschen; Schritte für Agenten gehören in einen Skill, Interna eines Skripts in seine Kommentare.
 
-  Das README, wenn sich Funktionen, Architektur oder Stand ändern. README und Doku nur auf Deutsch; jede Seite braucht `description:` im Front Matter (prüft der Workflow „Docs“). Links in README und Doku zeigen auf die [Website](https://speicherstadt.github.io/fixpunkt/), nicht auf `docs/*.md`.
+  Das README, wenn sich Funktionen, Architektur oder Stand ändern. README und Doku nur auf Deutsch; jede Seite braucht `description:` im Front Matter (prüft der Workflow „Docs“). Links in README und Doku zeigen auf die [Website](https://speicherstadt.github.io/fixpunkt/), nicht auf `docs/*.md`; Ausnahme sind die unveröffentlichten Seiten in `docs/internals/`, sie werden auf GitHub verlinkt.
 - **Änderungen am Aussehen** mit Screenshots vorher und nachher in der Beschreibung; die Bilder für „vorher“ entstehen vor der ersten Änderung.
 
   Die Bilder der Doku erneuert das nächste Release von selbst; wer sie eher braucht: **Actions → Update screenshots → Run workflow** (lokal `bun run docs:screenshots`, siehe [Entwicklung](entwicklung.md#screenshots-und-doku)). Danach die neuen Bilder ansehen.

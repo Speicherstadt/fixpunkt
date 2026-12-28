@@ -148,8 +148,8 @@ Punktwolke aus WebODM hoch.
 <summary><b>Was kann Fixpunkt, und was kommt noch?</b></summary>
 
 Alles auf einen Blick im [Funktionsumfang](https://speicherstadt.github.io/fixpunkt/funktionen.html); die
-iPhone-App mit RTK-Rover für Leitungsgräben und die Erprobung auf echten Baustellen stehen in der
-[Roadmap](https://github.com/Speicherstadt/fixpunkt/blob/main/docs/internals/roadmap.md), die nötigen Geräte unter
+iPhone-App mit RTK-Rover für Leitungsgräben samt ihren Geräten und die Erprobung auf echten Baustellen stehen in der
+[Roadmap](https://github.com/Speicherstadt/fixpunkt/blob/main/docs/internals/roadmap.md). Welche Drohne und welcher Server nötig sind, steht unter
 [Geräte](https://speicherstadt.github.io/fixpunkt/geraete.html).
 </details>
 

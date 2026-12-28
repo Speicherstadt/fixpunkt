@@ -95,6 +95,8 @@ Installation ohne Klicken lässt er sich auch vorgeben: `FIXPUNKT_USER` und `FIX
 > erreichbar ist – dann `FIXPUNKT_SECURE_COOKIES=true` setzen und für Passkeys die Adresse angeben:
 > `FIXPUNKT_PUBLIC_URL=https://fixpunkt.example.de`.
 
+Weiter mit den [Ersten Schritten](erste-schritte.md).
+
 ## Drohnenbilder auswerten
 
 Die Fotos der Drohne rechnet [OpenDroneMap](https://opendronemap.org/) zur Punktwolke. Mit einem NodeODM neben
