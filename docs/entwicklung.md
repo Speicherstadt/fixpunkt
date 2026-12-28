@@ -25,7 +25,7 @@ cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace
 bun run lint && bun run typecheck && bun run test && bun run build
 bun run e2e
-zensical build --strict   # wenn docs/ oder mkdocs.yml geändert
+(cd website && bun install --frozen-lockfile && bun run build && bun run typecheck && bun run check:dist)   # wenn docs/ oder website/ geändert
 ```
 
 `bun run lint` führt nach Biome auch [`checks`](https://github.com/firsttris/workflows#checks) aus (Einstellungen in
@@ -79,15 +79,14 @@ WCAG 2.2 AA. Farben nur als Token, Schrift- und Symbolgrößen auf der Skala.
 
 ```bash
 bun run docs:screenshots          # docs/screenshot-*.png, social-preview.png und die Beispiel-PDFs neu
-pip install -r requirements-docs.txt
-zensical serve                    # Doku unter http://localhost:8000
+cd website && bun install && bun run dev   # Doku unter http://localhost:4321/fixpunkt/
 ```
 
 In GitHub nimmt **Update screenshots** die Bilder nach jedem erfolgreichen Release auf, wenn sich seit den letzten
 Bildern etwas geändert hat, das sie zeigen (`ui/`, `crates/`, die Testdaten und Aufnahmen in `e2e/`), und committet,
 was sich geändert hat; danach baut **Docs** die Seite neu. Zwischendurch: **Actions → Update screenshots → Run
 workflow** (macht immer Bilder). Das Vorschaubild des PDF-Berichts (`screenshot-pdf.png`) rendert `pdftoppm` aus poppler-utils; fehlt es
-lokal, bleibt das alte Bild. Ohne passenden Playwright-Browser: `PW_CHROMIUM_PATH=/pfad/zu/chrome bun run docs:screenshots`. Die Doku baut [Zensical](https://zensical.org/) bei jedem Push auf `main` nach GitHub Pages.
+lokal, bleibt das alte Bild. Ohne passenden Playwright-Browser: `PW_CHROMIUM_PATH=/pfad/zu/chrome bun run docs:screenshots`. Die Doku baut `website/` (Astro Starlight mit `@speicherstadt/docs`) bei einem Push auf `main`, der sie ändert, nach GitHub Pages. Jede Seite braucht eine `description:`, eine neue Seite kommt ins Menü in `website/src/nav.ts`.
 
 ## Release
 

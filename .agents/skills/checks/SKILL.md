@@ -21,14 +21,10 @@ bun run e2e            # baut UI und Server, startet Playwright (setup, desktop,
 shellcheck scripts/install.sh   # wenn install.sh geändert
 ```
 
-Wenn sich `docs/`, `mkdocs.yml`, `overrides/` oder `scripts/doku-*` geändert haben
-(`pip install -r requirements-docs.txt`):
+Wenn sich `docs/` oder `website/` geändert haben:
 
 ```sh
-python -m unittest discover -s scripts/doku-aenderungsdatum
-python -m unittest discover -s scripts/doku-hinweise
-zensical build --strict
-test -z "$(grep -L '^description:' docs/*.md)"   # jede Seite mit description im Front Matter
+cd website && bun install --frozen-lockfile && bun run build && bun run typecheck && bun run check:dist
 ```
 
 ## Was übersprungen wird

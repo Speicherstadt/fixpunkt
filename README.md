@@ -15,7 +15,7 @@ Eine Programmdatei mit Web-UI, ETRS89/UTM32 und DHHN2016, ohne Cloud-Abo, auf de
 
 ![Status: In Entwicklung](https://img.shields.io/badge/Status-In%20Entwicklung-red)
 [![CI](https://github.com/Speicherstadt/fixpunkt/actions/workflows/ci.yml/badge.svg)](https://github.com/Speicherstadt/fixpunkt/actions/workflows/ci.yml)
-[![Doku](https://img.shields.io/badge/Doku-speicherstadt.github.io%2Ffixpunkt-4f46e5?logo=zensical&logoColor=white)](https://speicherstadt.github.io/fixpunkt/)
+[![Doku](https://img.shields.io/badge/Doku-speicherstadt.github.io%2Ffixpunkt-4f46e5?logo=astro&logoColor=white)](https://speicherstadt.github.io/fixpunkt/)
 [![Docker Pulls](https://img.shields.io/docker/pulls/tristanteu/fixpunkt?logo=docker&logoColor=white)](https://hub.docker.com/r/tristanteu/fixpunkt)
 
 [Warum?](#warum-fixpunkt) •

@@ -6,10 +6,10 @@ name: CI
 on:
   push:
     branches: [main]
-    paths-ignore: ["**.md", "docs/**", "LICENSE"]
+    paths-ignore: ["**.md", "docs/**", "website/**", "LICENSE"]
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
-    paths-ignore: ["**.md", "docs/**", "LICENSE"]
+    paths-ignore: ["**.md", "docs/**", "website/**", "LICENSE"]
   workflow_call:
   workflow_dispatch:
   # Wöchentlich auf main: neue Clippy-Regeln des neuesten Rust, neue Basis-Images
