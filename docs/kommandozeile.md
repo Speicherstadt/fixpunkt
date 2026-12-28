@@ -1,7 +1,7 @@
 ---
+title: "Kommandozeile für Skripte"
 description: >-
-  Fixpunkt auf der Kommandozeile: diff, stockpile, series, compare, ground, clean, georef, coords, measure, profile,
-  export – JSON-Ausgabe für Skripte, Exporte nach GeoTIFF, DXF, LandXML, OBJ, PLY, CSV.
+  Aushub, Haufwerk, Soll/Ist, Aufbereitung, Passpunkte und Exporte ohne Server auf der Kommandozeile rechnen, mit JSON-Ausgabe für Skripte.
 ---
 
 # Kommandozeile

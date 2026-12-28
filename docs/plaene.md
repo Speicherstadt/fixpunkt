@@ -1,12 +1,12 @@
 ---
+title: "DXF-Pläne und Plan/Ist"
 description: >-
-  DXF-Pläne in Fixpunkt: Lage- und Ausführungspläne als Hintergrund in der Ansicht, Höhenpunkte und Koten aus dem
-  Plan gegen das gemessene Gelände (Plan/Ist), Zonenkennung im Ostwert wird erkannt.
+  Lage- und Ausführungspläne als DXF hinter das Höhenbild legen und die Höhen aus dem Plan gegen das gemessene Gelände prüfen.
 ---
 
 # Pläne
 
-Im Reiter **Dokumentation** einer Baustelle, Abschnitt **Pläne**, lädt man Lage- oder Ausführungspläne als **DXF** hoch. Fixpunkt
+Im Reiter **Dokumentation** einer Baustelle, Abschnitt **Pläne**, lädst du Lage- oder Ausführungspläne als **DXF** hoch. Fixpunkt
 liest sie einmal ein und zeigt sie als Strichzeichnung über dem Höhenbild; Höhen aus dem Plan vergleicht es mit
 dem gemessenen Gelände.
 

@@ -1,7 +1,7 @@
 ---
+title: "Drohnenfotos mit NodeODM auswerten"
 description: >-
-  Drohnenfotos direkt in Fixpunkt auswerten: Fotos eines Flugs hochladen, NodeODM (OpenDroneMap) rechnet die
-  Punktwolke, Fixpunkt rechnet sie in die UTM-Zone der Baustelle um und legt sie als Aufnahme an.
+  Fotos eines Flugs hochladen: NodeODM rechnet die Punktwolke, Fixpunkt legt sie in der UTM-Zone der Baustelle als Aufnahme an.
 ---
 
 # Drohnenfotos auswerten
@@ -44,7 +44,7 @@ Ein vorhandener NodeODM (z. B. der Knoten einer WebODM-Installation oder ein Rec
 lassen sich weiterhin als Aufnahme hochladen ([Daten vorbereiten](daten.md)).
 
 > [!NOTE]
-> Photogrammetrie braucht Speicher: für 200 Fotos mit 20 Megapixeln rechnet man mit 16 GB RAM und einer
+> Photogrammetrie braucht Speicher: Für 200 Fotos mit 20 Megapixeln rechne mit 16 GB RAM und einer
 > Stunde Rechenzeit in der Qualität „Standard“. Fixpunkt selbst bleibt dabei bedienbar – Flüge haben eine eigene
 > Warteschlange und blockieren keine Berechnungen.
 
@@ -70,14 +70,20 @@ Auftrag. Die Fotos bleiben im Auftrag, bis er gelöscht wird; in NodeODM räumt 
 
 ## Koordinaten und Höhen
 
-- **Lage:** ODM rechnet in der UTM-Zone, in der die Fotos liegen – östlich von 12° Ost ist das Zone 33.
-  Fixpunkt liest das Bezugssystem aus der Punktwolke und rechnet sie millimetergenau in die Zone der Baustelle
-  um (Zone 32: EPSG:25832). WGS84 und ETRS89 gelten dabei als gleich; mit RTK über SAPOS sind die Koordinaten
-  ohnehin ETRS89.
-- **Höhen:** Die Drohne speichert in der Regel ellipsoidische Höhen. Für Normalhöhen im DHHN2016 die
-  **Höhenanomalie** der Baustelle als Höhenversatz eintragen – in Deutschland zwischen 36 und 50 m; den Wert
-  liefert `fixpunkt coords --geoid GCG2016.txt` ([Kommandozeile](kommandozeile.md)). Auf einer Baustelle ändert
-  er sich nur um Millimeter, ein Wert genügt.
+### Lage
+
+ODM rechnet in der UTM-Zone, in der die Fotos liegen; östlich von 12° Ost ist das Zone 33. Fixpunkt liest das
+Bezugssystem aus der Punktwolke und rechnet sie millimetergenau in die Zone der Baustelle um (Zone 32: EPSG:25832).
+
+WGS84 und ETRS89 gelten dabei als gleich; mit RTK über SAPOS sind die Koordinaten ohnehin ETRS89.
+
+### Höhen: Höhenversatz eintragen
+
+Die Drohne speichert in der Regel ellipsoidische Höhen. Für Normalhöhen im DHHN2016 trägst du die
+**Höhenanomalie** der Baustelle als Höhenversatz ein, in Deutschland zwischen 36 und 50 m.
+
+Den Wert liefert `fixpunkt coords --geoid GCG2016.txt` ([Kommandozeile](kommandozeile.md)). Auf einer Baustelle
+ändert er sich nur um Millimeter, ein Wert genügt.
 
 > [!TIP]
 > Probe mit einem Punkt bekannter Höhe (Kanaldeckel, Höhenbolzen): in der [Ansicht](ansicht.md) mit **Punkt**

@@ -1,10 +1,10 @@
 ---
+title: "Baustelle dokumentieren mit Fotos"
 description: >-
-  Baustelle dokumentieren in Fixpunkt: Zwangspunkte mit Sollhöhe gegen das aktuelle Gelände prüfen, Leitungen
-  nachzeichnen, Fotos mit GPS-Position an ihrer Stelle zeigen, Notizen mit Koordinaten – als PDF-Bericht und DXF.
+  Zwangspunkte gegen das Gelände prüfen, Leitungen nachzeichnen, Fotos und Notizen verorten und alles als PDF-Bericht oder DXF weitergeben.
 ---
 
-# Dokumentation
+# Baustelle dokumentieren
 
 Im Reiter **Dokumentation** einer Baustelle stehen die [Pläne](plaene.md) und darunter, was neben den Massen
 festgehalten werden muss: Zwangspunkte, Leitungen, Fotos und Notizen. Alles mit Lage erscheint auch in der [Ansicht](ansicht.md) –
@@ -23,7 +23,7 @@ Stelle liefert die [Ansicht](ansicht.md) mit **Punkt**.
 
 ## Leitungen
 
-Den Verlauf einer Leitung zeichnet man in der [Ansicht](ansicht.md#leitungen-zeichnen) nach: **Leitung zeichnen**,
+Den Verlauf einer Leitung zeichnest du in der [Ansicht](ansicht.md#leitungen-zeichnen) nach: **Leitung zeichnen**,
 die Punkte entlang der Leitung anklicken, Name und Notiz (Material, Durchmesser) eingeben, **Leitung speichern**.
 Jeder Punkt bekommt die Höhe des Geländes der gezeigten Aufnahme darunter – im offenen Graben also die Höhe, auf
 der die Leitung liegt. In der Liste stehen Länge und Zahl der Punkte.
@@ -37,7 +37,9 @@ Original.
 
 Speichert das Gerät auch die **Blickrichtung** (EXIF `GPSImgDirection`, bei Drohnen und den meisten Handys mit
 Kompass), steht sie in der Liste („Blickrichtung 135° (SO)“), im PDF-Bericht und als Sichtkegel am Foto in der
-Ansicht. Fixpunkt dreht sie von geografisch Nord auf Gitter-Nord der Baustelle (Meridiankonvergenz, in
+Ansicht.
+
+Fixpunkt dreht sie von geografisch Nord auf Gitter-Nord der Baustelle (Meridiankonvergenz, in
 Deutschland bis etwa 2°); eine Angabe zu magnetisch Nord wird wie geografisch behandelt (3–4° Unterschied).
 
 > [!NOTE]

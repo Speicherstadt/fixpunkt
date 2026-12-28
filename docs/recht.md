@@ -1,8 +1,7 @@
 ---
+title: "Abrechnung und Recht beim Drohnenaufmaß"
 description: >-
-  Darf man mit Fixpunkt abrechnen? Rechtsgrundlagen für das Aufmaß per Drohne: BGB und VOB, keine
-  Zertifizierungspflicht für die Software, Eichrecht, EU-Drohnenrecht, Datenschutz, Aufbewahrung – mit Checkliste
-  und Mustertext für die Vereinbarung mit dem Auftraggeber.
+  Darf man mit Fixpunkt abrechnen? BGB, VOB, Eichrecht, Drohnenrecht und Datenschutz mit Checkliste und Mustertext für den Auftraggeber.
 ---
 
 # Abrechnung und Recht
@@ -47,14 +46,18 @@ Ist die VOB/B vereinbart (bei Aufträgen öffentlicher Auftraggeber die Regel, u
   genau ein solcher Beleg.
 - **Abs. 2:** Die Feststellungen für die Abrechnung sind dem Fortgang der Leistung entsprechend **möglichst
   gemeinsam** vorzunehmen. Für Leistungen, die später schwer feststellbar sind, beantragt der Auftragnehmer
-  **rechtzeitig gemeinsame Feststellungen**. → Beim Aushub ist das das **Urgelände**: Nach dem ersten Baggerhub
+  **rechtzeitig gemeinsame Feststellungen**.
+
+  → Beim Aushub ist das das **Urgelände**: Nach dem ersten Baggerhub
   lässt es sich nicht mehr messen. Deshalb vor Beginn fliegen und die Aufnahme vom Auftraggeber bestätigen
   lassen.
 
 Die **VOB/C** regelt die Abrechnung je Gewerk, für Erdarbeiten die **DIN 18300** (mit den allgemeinen Regeln der
 **DIN 18299**), jeweils Abschnitt 5 „Abrechnung“. Danach wird die Leistung aus Zeichnungen ermittelt, wo die
 Ausführung ihnen entspricht, sonst **aufgemessen**; Aushub wird in der Regel nach Raummaß im Abtrag, also im
-gewachsenen Zustand, abgerechnet. Genau das rechnet Fixpunkt: das Volumen zwischen zwei Geländeständen, in festem
+gewachsenen Zustand, abgerechnet.
+
+Genau das rechnet Fixpunkt: das Volumen zwischen zwei Geländeständen, in festem
 Boden ([Methode](methode.md)). Womit aufgemessen wird – Messband, Tachymeter, GNSS oder Drohne –, legen weder
 VOB/B noch DIN 18300 fest.
 
@@ -63,7 +66,9 @@ VOB/B noch DIN 18300 fest.
 Bei Aufträgen von Bund, Ländern und Kommunen können die Vertragsunterlagen weitere Vorgaben machen, etwa
 Zusätzliche Technische Vertragsbedingungen (z. B. ZTV E-StB im Straßenbau), eine Mengenberechnung nach den
 **REB-Verfahrensbeschreibungen** oder die Übergabe im **GAEB-Format**. Dann gelten diese Vorgaben; die
-Leistungsbeschreibung vorher darauf prüfen. Fixpunkt gibt das Aufmaß als GAEB DA XML X31 aus
+Leistungsbeschreibung vorher darauf prüfen.
+
+Fixpunkt gibt das Aufmaß als GAEB DA XML X31 aus
 ([Abrechnung](abrechnung.md#4a-gaeb-x31-für-die-abrechnungssoftware)) – mit Mengen je Position, ohne
 Rechenansätze nach REB-VB 23.003. Bei privaten Bauherren und unter Unternehmen gibt es solche Vorgaben
 nur, wenn sie vereinbart sind.
@@ -72,7 +77,9 @@ nur, wenn sie vereinbart sind.
 
 Kommt es zum Streit, würdigt das Gericht Beweise frei (**§ 286 ZPO**) und zieht meist einen Sachverständigen hinzu
 (**§§ 402 ff. ZPO**). Es zählt, ob die Menge **nachvollziehbar und richtig** ist, nicht, mit welchem Programm sie
-berechnet wurde. Darum hält Fixpunkt alles fest, was ein Sachverständiger braucht: die Aufnahmen selbst,
+berechnet wurde.
+
+Darum hält Fixpunkt alles fest, was ein Sachverständiger braucht: die Aufnahmen selbst,
 Datum, Abrechnungsgrenzen, Rasterweite, Bodenfilter, und die Berechnung lässt sich jederzeit mit denselben Daten
 wiederholen. Wie genau die Rechnung ist und wie sie geprüft wurde, steht unter
 [Methode und Genauigkeit](methode.md).
@@ -127,18 +134,18 @@ Auf Drohnenfotos können Personen, Kennzeichen und Nachbargrundstücke zu sehen 
   per Aushang an der Baustelle; Flugzeit möglichst so legen, dass wenige Personen in der Grube sind.
 - **Datensparsam:** Fixpunkt rechnet mit Geländemodellen; die Fotos braucht man nur für die Auswertung und das
   Orthofoto. Rohfotos nach der Auswertung löschen, wenn sie nicht mehr gebraucht werden.
-- **Eigener Server:** Fixpunkt läuft selbst gehostet, die Daten gehen an keinen fremden Dienst. Nur die
-  Hintergrundkarte lädt der Browser von OpenStreetMap; abschalten mit `FIXPUNKT_MAP_TILES=none`
-  ([Konfiguration](konfiguration.md)). Läuft der Server
-  bei einem Hoster, mit diesem einen **Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO)** schließen – die
-  großen Hoster bieten ihn als Standard an.
+- **Eigener Server:** Fixpunkt läuft selbst gehostet, die Daten gehen an keinen fremden Dienst.
+    - Nur die Hintergrundkarte lädt der Browser von OpenStreetMap; abschalten mit `FIXPUNKT_MAP_TILES=none` ([Konfiguration](konfiguration.md)).
+    - Läuft der Server bei einem Hoster, mit diesem einen **Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO)** schließen; die großen Hoster bieten ihn als Standard an.
 - **Zugriff:** Benutzer und Rollen in Fixpunkt begrenzen, wer Aufnahmen sieht ([Benutzer und Rollen](benutzer.md)).
 - **Veröffentlichen:** Bilder mit erkennbaren Personen nicht ohne Einwilligung veröffentlichen (z. B. auf der
   Firmenwebsite); für Bericht und Abrechnung an den Auftraggeber gilt das nicht.
 
 ## Aufbewahren
 
-Mengenberichte sind Belege zur Rechnung und werden mit ihr aufbewahrt (**§ 147 AO, § 257 HGB**). Damit die Menge
+Mengenberichte sind Belege zur Rechnung und werden mit ihr aufbewahrt (**§ 147 AO, § 257 HGB**).
+
+Damit die Menge
 später nachprüfbar bleibt, zusätzlich die Aufnahmen und die Datenbank sichern ([Backup und Updates](backup.md)).
 Für Streitigkeiten aus dem Bauvertrag ist es sinnvoll, die Daten mindestens bis zum Ende der Gewährleistung
 aufzuheben (bei Bauwerken in der Regel fünf Jahre nach Abnahme, **§ 634a BGB**).
@@ -180,7 +187,9 @@ Als Ergänzung zum Auftrag oder per E-Mail, die der Auftraggeber bestätigt:
 > Die Aushubmengen werden durch Befliegung mit einer Vermessungsdrohne mit RTK ermittelt, Lagebezug
 > ETRS89/UTM32, Höhen DHHN2016. Grundlage ist eine Aufnahme des Urgeländes vor Beginn der Arbeiten, die der
 > Auftraggeber nach Erhalt innerhalb von fünf Werktagen prüft; Einwände werden vor Beginn der Arbeiten
-> geklärt. Abgerechnet wird nach Raummaß im Abtrag je vereinbartem Abrechnungsbereich, als Differenz zwischen
+> geklärt.
+>
+> Abgerechnet wird nach Raummaß im Abtrag je vereinbartem Abrechnungsbereich, als Differenz zwischen
 > Urgelände und der jeweils letzten Aufnahme. Die Mengenberichte mit Lageplan, Abrechnungsgrenzen und
 > Berechnungsgrundlagen werden den Abschlags- und Schlussrechnungen beigefügt. Der Auftraggeber kann jede Aufnahme
 > und Berechnung auf Wunsch einsehen oder durch eine Kontrollmessung prüfen lassen.
@@ -189,14 +198,12 @@ Den Text an den Vertrag anpassen, etwa wenn nach Tonnen oder LKW-Ladungen abgere
 
 ## Was Fixpunkt dazu beiträgt
 
-| Anforderung | In Fixpunkt |
-|---|---|
-| prüfbare Mengenberechnung (§ 650g BGB, § 14 VOB/B) | Mengenbericht als PDF mit Karte, Bereichen, Mengen und Berechnungsgrundlagen ([Aushub berechnen](aushub.md#4-mengenbericht)); Aufmaßblatt je Zeitraum mit LV-Position, Preis und Betrag ([Abrechnung](abrechnung.md)) |
-| Vorgaben des Auftraggebers zum Datenaustausch (GAEB) | Aufmaß als GAEB DA XML X31 je LV-Position ([Abrechnung](abrechnung.md#4a-gaeb-x31-für-die-abrechnungssoftware)) |
-| Plausibilisierung | Lieferscheine und Wiegescheine einlesen, Abweichung zur gemessenen Menge je Material ([Abrechnung](abrechnung.md#abgleich)) |
-| gemeinsame Feststellung (§ 14 Abs. 2 VOB/B) | jede Aufnahme bleibt unverändert gespeichert, mit Datum; Freigabe-Link, über den der Auftraggeber das eingefrorene Aufmaß anerkennt oder Einwand erhebt, mit Name und Zeit im PDF ([Freigabe](abrechnung.md#5-freigabe-durch-den-auftraggeber)) |
-| nachvollziehbar und wiederholbar | gleiche Daten und Einstellungen ergeben dieselbe Menge; Verfahren offen beschrieben ([Methode](methode.md)) |
-| Genauigkeit belegbar | Rechnung gegen bekannte Formeln geprüft; Kontrollpunkte und Passpunkte mit Restklaffen |
-| amtliches Koordinatensystem | ETRS89/UTM32 (EPSG:25832), Höhen DHHN2016 |
-| Datenschutz | selbst gehostet, keine Weitergabe an Dritte, Rollen für den Zugriff |
-| Aufbewahrung | Daten auf dem eigenen Server, Sicherung nach [Backup und Updates](backup.md) |
+- **Prüfbare Mengenberechnung (§ 650g BGB, § 14 VOB/B):** Mengenbericht als PDF mit Karte, Bereichen, Mengen und Berechnungsgrundlagen ([Aushub berechnen](aushub.md#4-mengenbericht)); Aufmaßblatt je Zeitraum mit LV-Position, Preis und Betrag ([Abrechnung](abrechnung.md))
+- **Vorgaben des Auftraggebers zum Datenaustausch (GAEB):** Aufmaß als GAEB DA XML X31 je LV-Position ([Abrechnung](abrechnung.md#4a-gaeb-x31-für-die-abrechnungssoftware))
+- **Plausibilisierung:** Lieferscheine und Wiegescheine einlesen, Abweichung zur gemessenen Menge je Material ([Abrechnung](abrechnung.md#abgleich))
+- **Gemeinsame Feststellung (§ 14 Abs. 2 VOB/B):** jede Aufnahme bleibt unverändert gespeichert, mit Datum; Freigabe-Link, über den der Auftraggeber das eingefrorene Aufmaß anerkennt oder Einwand erhebt, mit Name und Zeit im PDF ([Freigabe](abrechnung.md#5-freigabe-durch-den-auftraggeber))
+- **Nachvollziehbar und wiederholbar:** gleiche Daten und Einstellungen ergeben dieselbe Menge; Verfahren offen beschrieben ([Methode](methode.md))
+- **Genauigkeit belegbar:** Rechnung gegen bekannte Formeln geprüft; Kontrollpunkte und Passpunkte mit Restklaffen
+- **Amtliches Koordinatensystem:** ETRS89/UTM32 (EPSG:25832), Höhen DHHN2016
+- **Datenschutz:** selbst gehostet, keine Weitergabe an Dritte, Rollen für den Zugriff
+- **Aufbewahrung:** Daten auf dem eigenen Server, Sicherung nach [Backup und Updates](backup.md)

@@ -1,8 +1,7 @@
 ---
+title: "Aufmaß, Lieferscheine und GAEB X31"
 description: >-
-  Abrechnung in Fixpunkt: Leistungsposition und Einheitspreis je Bereich, Umrechnung in Tonnen, m³ lose und
-  LKW-Ladungen, Schichten (Homogenbereiche) nach Tiefe, Aufmaß je Zeitraum als PDF, Lieferscheine als CSV
-  einlesen und gegen die gemessene Menge prüfen, GAEB X31, Freigabe durch den Auftraggeber per Link.
+  Aufmaß je Zeitraum aus den gemessenen Mengen: mit Preisen, Lieferscheinen, GAEB X31 und Freigabe durch den Auftraggeber per Link.
 ---
 
 # Abrechnung
@@ -53,7 +52,7 @@ m³ lose bleibt dann ohne Betrag, und ein Hinweis nennt die betroffenen Bereiche
 
 ## 3. Aufmaß für einen Zeitraum
 
-Im Reiter **Abrechnung** wählt man **Von** und **Bis**; vorgeschlagen ist der letzte Zeitraum, von der vorletzten bis
+Im Reiter **Abrechnung** wählst du **Von** und **Bis**; vorgeschlagen ist der letzte Zeitraum, von der vorletzten bis
 zur letzten Befliegung. Die Menge eines Zeitraums ist
 
 > Aushub gegen das Urgelände bis „Bis“ − Aushub gegen das Urgelände bis „Von“.
@@ -70,7 +69,7 @@ und die verwendeten Kennwerte. Beträge sind auf Cent gerundet.
 ## 3a. Schichten (Homogenbereiche)
 
 Oberboden, Lehm und Fels haben verschiedene Preise und gehen oft an verschiedene Stellen. Unter **Abrechnung →
-Schichten** legt man sie von oben nach unten an:
+Schichten** legst du sie von oben nach unten an:
 
 | Schicht | Unterkante | LV-Position | Einheitspreis |
 |---|---|---|---|
@@ -78,13 +77,15 @@ Schichten** legt man sie von oben nach unten an:
 | Lehm | 1,5 m | 02.01.0020 | 9,00 €/m³ |
 | Fels | bis Sohle | 02.01.0030 | 40,00 €/m³ |
 
-Die Unterkante zählt **unter dem Urgelände**, an jeder Stelle der Grube. Je Rasterzelle mit Abtragstiefe *d*
-rechnet Fixpunkt in die Schicht von *oben* bis *unten* den Anteil
+Die Unterkante zählt **unter dem Urgelände**, an jeder Stelle der Grube. Bei 2 m Aushub sind das also 0,3 m
+Oberboden, 1,2 m Lehm und 0,5 m Fels. Die Schichten zusammen ergeben genau den Abtrag des Bereichs.
 
-> min(*d*, unten) − oben (nicht negativ)
+??? note "Die Formel je Rasterzelle"
+    Je Rasterzelle mit Abtragstiefe *d* rechnet Fixpunkt in die Schicht von *oben* bis *unten* den Anteil
 
-– bei 2 m Aushub also 0,3 m Oberboden, 1,2 m Lehm und 0,5 m Fels. Die Schichten zusammen ergeben genau den Abtrag
-des Bereichs (geprüft gegen eine Grube mit bekannten Schichtdicken).
+    > min(*d*, unten) − oben (nicht negativ)
+
+    Geprüft ist das gegen eine Grube mit bekannten Schichtdicken.
 
 - Jede Schicht ist zugleich ein **Material** mit eigenen Kennwerten (Dichte, Auflockerung).
 - Hat eine Schicht keinen eigenen Preis, gilt der des Bereichs.
@@ -94,7 +95,7 @@ des Bereichs (geprüft gegen eine Grube mit bekannten Schichtdicken).
   und rechnet bis dahin je Bereich.
 
 Die Schichtgrenzen sind waagerecht unter dem Urgelände angenommen, wie in einem Baugrundgutachten mit mittleren
-Schichtdicken. Liegt eine Grenze schräg oder springt sie, teilt man die Grube in mehrere Bereiche.
+Schichtdicken. Liegt eine Grenze schräg oder springt sie, teil die Grube in mehrere Bereiche.
 
 ## 4. Lieferscheine
 
@@ -119,14 +120,16 @@ von „Bis“ liegt.
 
 ### Abgleich
 
-Je Material rechnet Fixpunkt die Scheine des Zeitraums in m³ fest um (Tonnen über die Dichte, m³ lose über die
-Auflockerung, Fahrten über Nutzlast und Dichte) und stellt sie der gemessenen Menge gegenüber. Die Abweichung ist
+Je Material rechnet Fixpunkt die Scheine des Zeitraums in m³ fest um und stellt sie der gemessenen Menge
+gegenüber: Tonnen über die Dichte, m³ lose über die Auflockerung, Fahrten über Nutzlast und Dichte. Die Abweichung ist
 
 > (geliefert − gemessen) ÷ gemessen.
 
 Über 10 % ist sie hervorgehoben. Kleine Abweichungen sind normal: Kennwerte sind Mittelwerte, LKW fahren selten
-genau voll. Große Abweichungen deuten auf falsche Kennwerte, vergessene Scheine, Material aus einem anderen
-Bereich oder eine fehlende Befliegung hin. Auf den ersten Baustellen ist der Abgleich der beste Beleg, dass die
+genau voll.
+
+Große Abweichungen deuten auf falsche Kennwerte, vergessene Scheine, Material aus einem anderen Bereich oder eine
+fehlende Befliegung hin. Auf den ersten Baustellen ist der Abgleich der beste Beleg, dass die
 Drohnenmengen stimmen ([Abrechnung und Recht → Checkliste](recht.md#checkliste)).
 
 ## 4a. GAEB X31 für die Abrechnungssoftware
@@ -135,17 +138,20 @@ Drohnenmengen stimmen ([Abrechnung und Recht → Checkliste](recht.md#checkliste
 X31** herunter. Die Datei lässt sich in AVA- und Abrechnungsprogramme einlesen, die GAEB beherrschen; das ist
 bei öffentlichen Auftraggebern üblich.
 
-- Je **LV-Position** steht die Menge in der Einheit des Preises (m³ fest, m³ lose oder t). Bereiche oder
-  Schichten mit derselben LV-Position werden addiert; Bereiche ohne LV-Position fehlen in der Datei.
-- Die Gliederung der Ordnungszahl ergibt sich aus den LV-Positionen, z. B. `02.01.0010` → zwei Stufen mit je
-  2 Stellen und eine Position mit 4 Stellen. Alle LV-Positionen müssen derselben Gliederung folgen.
-- Fixpunkt überträgt je Position die **Gesamtmenge**, keine Rechenansätze nach REB-VB 23.003 – die Menge stammt
-  aus dem Vergleich zweier Geländemodelle. Die Fachdokumentation erlaubt das ausdrücklich (GAEB DA XML 3.3,
-  Ausgabe 2023-01, Kapitel 7.3). Den Nachweis, wie die Menge entstand, liefert das Aufmaßblatt (PDF).
-- Der Knopf erscheint, sobald es LV-Positionen gibt und sich jede Menge in ihre Preiseinheit umrechnen lässt.
+- **Je LV-Position** steht die Menge in der Einheit des Preises (m³ fest, m³ lose oder t).
+- **Zusammenfassung:** Bereiche oder Schichten mit derselben LV-Position werden addiert. Bereiche ohne LV-Position fehlen in der Datei.
+- **Gliederung:** Alle LV-Positionen müssen derselben Gliederung der Ordnungszahl folgen.
+- **Keine Rechenansätze:** Die Datei enthält je Position die Gesamtmenge, keine Rechenansätze nach REB-VB 23.003.
+- **Knopf:** Er erscheint, sobald es LV-Positionen gibt und sich jede Menge in ihre Preiseinheit umrechnen lässt.
 
-Jede erzeugte Datei entspricht dem offiziellen Schema `GAEB_DA_XML_31_3.3_2023-01.xsd`; die CI prüft das
-bei jeder Änderung gegen das Schema von [gaeb.de](https://www.gaeb.de).
+**Schema:** Jede erzeugte Datei entspricht dem offiziellen Schema `GAEB_DA_XML_31_3.3_2023-01.xsd`; die CI prüft den
+Export gegen das Schema von [gaeb.de](https://www.gaeb.de).
+
+??? note "Aufbau der Ordnungszahl und warum die Gesamtmenge genügt"
+    - **Gliederung:** Sie ergibt sich aus den LV-Positionen, z. B. `02.01.0010` → zwei Stufen mit je 2 Stellen und eine Position mit 4 Stellen.
+    - **Gesamtmenge:** Die Menge stammt aus dem Vergleich zweier Geländemodelle.
+    - **Erlaubt:** Die Fachdokumentation lässt das ausdrücklich zu (GAEB DA XML 3.3, Ausgabe 2023-01, Kapitel 7.3).
+    - **Nachweis:** Wie die Menge entstand, zeigt das Aufmaßblatt (PDF).
 
 ## 5. Freigabe durch den Auftraggeber
 
@@ -167,19 +173,4 @@ einen Link:
 
 Der Link ist so geheim wie ein Passwort: Wer ihn hat, sieht dieses eine Aufmaß – nichts sonst von der Baustelle.
 
-## Über die API
-
-| Was | Aufruf |
-|---|---|
-| Kennwerte lesen, ersetzen | `GET`/`PUT /api/sites/{id}/billing/settings` |
-| Aufmaß als JSON | `GET /api/sites/{id}/billing?from={Aufnahme}&to={Aufnahme}` |
-| Aufmaßblatt als PDF | `GET /api/sites/{id}/billing.pdf?from=…&to=…` |
-| GAEB X31 | `GET /api/sites/{id}/billing.x31?from=…&to=…` |
-| Lieferscheine | `GET`/`POST /api/sites/{id}/deliveries`, `DELETE /api/deliveries/{id}` |
-| CSV einlesen | `PUT /api/sites/{id}/deliveries.csv` (Datei als Körper) |
-| Schichten | `layers` in `PUT /api/sites/{id}/billing/settings` (`name`, `bottomM`, `lvPosition`, `unitPrice`, `priceUnit`) |
-| Freigaben | `GET`/`POST /api/sites/{id}/billing/shares`, `DELETE /api/billing/shares/{id}`, `GET …/{id}/pdf` |
-| Freigabe ohne Anmeldung | `GET /api/public/shares/{token}`, `POST …/decision`, `GET …/pdf` |
-| Preis am Bereich | `PATCH /api/regions/{id}` mit `lvPosition`, `unitPrice`, `priceUnit` (`m3`, `m3_loose`, `t`) |
-
-Mit einem [API-Token](benutzer.md#api-tokens) lassen sich so Lieferscheine aus anderen Programmen übernehmen.
+Lieferscheine aus anderen Programmen übernehmen und Aufmaße abrufen geht auch über die [API der Abrechnung](abrechnung-api.md).

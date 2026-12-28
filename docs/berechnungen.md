@@ -1,12 +1,12 @@
 ---
+title: "Haufwerk, Soll/Ist, Zeitreihe, Export"
 description: >-
-  Weitere Berechnungen in Fixpunkt: Haufwerk gegen Basisfläche, Soll/Ist gegen Sohlhöhe, geneigte Ebene oder
-  Soll-Geländemodell, Zeitreihe über die Bauphase, Export nach GeoTIFF, DXF, LandXML, CSV und OBJ, Orthofoto als GeoTIFF, Passpunkte.
+  Haufwerke messen, die Sohle gegen Soll prüfen, den Baufortschritt verfolgen, für CAD exportieren und Aufnahmen über Passpunkte ausrichten.
 ---
 
 # Haufwerk, Soll/Ist, Zeitreihe, Export, Passpunkte
 
-Neben dem [Aushub](aushub.md) rechnet Fixpunkt im Reiter **Massen** unter **Berechnungen** fünf weitere Arten. Die Art wählt man oben
+Neben dem [Aushub](aushub.md) rechnet Fixpunkt im Reiter **Massen** unter **Berechnungen** fünf weitere Arten. Die Art wählst du oben
 im Bereich; jede hat ihr eigenes Formular, das Ergebnis öffnet sich aus der Liste darunter.
 
 ## Haufwerk
@@ -64,7 +64,10 @@ Für CAD und Vermessung aus einer Aufnahme, optional nur innerhalb von Bereichen
 | Oberfläche als TIN (LandXML) | für Tiefbau- und CAD-Programme |
 | Rasterpunkte (CSV) | `x;y;z` |
 | Dreiecksnetz (OBJ) | für 3D-Programme, relativ zu einem Bezugspunkt |
-| Orthofoto (GeoTIFF) | das [Orthofoto](ansicht.md#orthofoto) der Aufnahme in voller Auflösung (höchstens 8192 Pixel je Seite), RGBA, auf die gewählten Bereiche zugeschnitten und außerhalb durchsichtig; nur wählbar, wenn die Aufnahme eins hat |
+| Orthofoto (GeoTIFF) | das [Orthofoto](ansicht.md#orthofoto) der Aufnahme in voller Auflösung, siehe unten |
+
+Das Orthofoto kommt als RGBA mit höchstens 8192 Pixeln je Seite, auf die gewählten Bereiche zugeschnitten und
+außerhalb durchsichtig. Wählbar ist es nur, wenn die Aufnahme eins hat.
 
 Große Flächen werden für LandXML, CSV und OBJ ausgedünnt (höchstens 250.000 Punkte), damit CAD-Programme sie
 öffnen. Alle Dateien liegen im Koordinatensystem der Baustelle (EPSG:25832) – das Orthofoto bleibt in dem seiner
@@ -80,7 +83,9 @@ bekannt sind (Passpunktplatten, Kanaldeckel, Bolzen, vom Vermesser eingemessen).
 
 1. Im Reiter **Massen** unter **Berechnungen → Passpunkte** die Aufnahme wählen.
 2. Je Punkt die Koordinate in der Aufnahme (in der [Ansicht](ansicht.md) mit **Punkt** messen) und die
-   Sollkoordinate eintragen – oder unter **Liste einfügen** aus einer Tabelle kopieren: eine Zeile je Punkt mit
+   Sollkoordinate eintragen – oder unter **Liste einfügen** aus einer Tabelle kopieren.
+
+   Je Punkt eine Zeile mit
    Name, x, y, z in der Aufnahme, Ost, Nord, Höhe (wie `fixpunkt georef --gcp`).
 3. Die **Vorschau** rechnet sofort: Verschiebung, Maßstab und die **Restklaffen** je Punkt. Fällt ein Punkt aus
    der Reihe, ist er vermutlich falsch zugeordnet – korrigieren oder entfernen.

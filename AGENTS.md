@@ -13,8 +13,8 @@ hierher. Vor dem Start die Abschnitte lesen, die die Änderung berühren.
 
 Die Doku liegt in `docs/` (<https://speicherstadt.github.io/fixpunkt/>), gebaut aus `website/` mit Astro Starlight und
 [`@speicherstadt/docs`](https://github.com/Speicherstadt/bausteine) (`.github/workflows/docs.yml`). Vor einer Änderung die betroffenen Seiten lesen:
-`architektur.md`, `methode.md`, `aushub.md`, `funktionen.md`, `roadmap.md`; für den Rechenkern
-`crates/processing/README.md`.
+`architektur.md`, `methode.md`, `aushub.md`, `funktionen.md`, `internals/roadmap.md`,
+`internals/server-module.md`; für den Rechenkern `crates/processing/README.md`. `docs/internals/` wird nicht veröffentlicht.
 
 ## Skills
 

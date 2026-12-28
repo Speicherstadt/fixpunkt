@@ -1,7 +1,7 @@
 ---
+title: "Aushub berechnen mit Drohnendaten"
 description: >-
-  Aushub mit Fixpunkt berechnen: Aufnahmen hochladen, Abrechnungsgrenzen setzen, zwei Aufnahmen vergleichen,
-  Mengenbericht lesen und als PDF, CSV oder GeoTIFF weitergeben.
+  Zwei Aufnahmen hochladen, Grenzen setzen und vergleichen: So bekommst du Abtrag und Auftrag je Bereich als Mengenbericht.
 ---
 
 # Aushub berechnen
@@ -16,47 +16,59 @@ Der Ablauf für eine Baugrube: **Urgelände fliegen → Aushub fliegen → beide
 Im Reiter **Aufnahmen** nimmt **Aufnahme hochladen** eine oder mehrere Dateien: Punktwolken (LAS, LAZ, E57, XYZ, CSV, TXT, PTS) oder
 Höhenmodelle (GeoTIFF, ASC). Der Name der Aufnahme kommt aus dem Dateinamen.
 
-Als Datum gilt zunächst der Zeitpunkt des Hochladens. Zeitreihe, Überblick, Vorauswahl der Berechnung und die
-Zeiträume der Abrechnung ordnen nach diesem Datum – bei Flügen, die erst später hochgeladen werden, in der
-Spalte **Aufnahme vom** das **Flugdatum** eintragen. Bei [Drohnenfotos](drohnenfotos.md) trägt man es schon
-vor dem Auswerten ein.
-
-Große Dateien laden in Stücken hoch. Reißt die Verbindung ab – Funkloch auf der Baustelle, WLAN gewechselt –,
-macht Fixpunkt von selbst weiter, wo es aufgehört hat. Wird die Seite zwischendurch geschlossen, dieselbe Datei
-einfach noch einmal wählen: der Upload setzt fort, statt von vorn zu beginnen. Unfertige Uploads verwirft der
-Server nach einer Woche.
-
-Nach dem Hochladen prüft Fixpunkt jede Datei im Hintergrund – Status **Wird geprüft**, dann **Bereit** mit Anzahl
-der Punkte. Eine Datei, die sich nicht lesen lässt, steht auf **Fehlgeschlagen** mit dem Grund. Die Liste
-aktualisiert sich von selbst, auch für Kolleginnen und Kollegen, die die Baustelle gerade offen haben.
-
 > [!TIP]
 > Aus OpenDroneMap: die georeferenzierte Punktwolke `odm_georeferencing/odm_georeferenced_model.laz` oder das
 > Geländemodell `odm_dem/dtm.tif`. Mehr unter [Daten vorbereiten](daten.md).
 
+### Flugdatum eintragen
+
+Als Datum gilt zunächst der Zeitpunkt des Hochladens. Zeitreihe, Überblick, Vorauswahl der Berechnung und die
+Zeiträume der Abrechnung ordnen nach diesem Datum.
+
+Lädst du einen Flug erst später hoch, trag in der Spalte **Aufnahme vom** das **Flugdatum** ein. Bei
+[Drohnenfotos](drohnenfotos.md) trägst du es schon vor dem Auswerten ein.
+
+### Große Dateien und Prüfung
+
+- **Stücke:** Große Dateien laden in Stücken hoch.
+- **Abbruch:** Reißt die Verbindung ab (Funkloch auf der Baustelle, WLAN gewechselt), macht Fixpunkt von selbst weiter, wo es aufgehört hat.
+- **Seite geschlossen:** Wähle dieselbe Datei noch einmal: Der Upload setzt fort, statt von vorn zu beginnen.
+- **Unfertige Uploads** verwirft der Server nach einer Woche.
+- **Prüfung:** Fixpunkt prüft jede Datei im Hintergrund: Status **Wird geprüft**, dann **Bereit** mit Anzahl der Punkte.
+- **Fehler:** Eine Datei, die sich nicht lesen lässt, steht auf **Fehlgeschlagen** mit dem Grund.
+- **Live:** Die Liste aktualisiert sich von selbst, auch für alle anderen, die die Baustelle gerade offen haben.
+
 ## 2. Abrechnungsgrenzen
 
-Bereiche stehen im Reiter **Massen**. Sie lassen sich direkt in der [Ansicht](ansicht.md#bereiche-zeichnen)
-zeichnen oder als GeoJSON hochladen: **Grenze hochladen** nimmt eine GeoJSON-Datei. Jedes Polygon darin wird ein eigener Bereich, mit dem Namen aus
-der Eigenschaft `name` (oder `Bezeichnung`, `id`). So lässt sich eine Baugrube in Abschnitte teilen, die einzeln
-abgerechnet werden. Ohne Bereich rechnet Fixpunkt über die ganze Überlappung der beiden Aufnahmen.
+Bereiche stehen im Reiter **Massen**. Du kannst sie direkt in der [Ansicht](ansicht.md#bereiche-zeichnen)
+zeichnen oder als GeoJSON hochladen.
+
+- **Grenze hochladen** nimmt eine GeoJSON-Datei. Jedes Polygon darin wird ein eigener Bereich.
+- **Name:** aus der Eigenschaft `name` (oder `Bezeichnung`, `id`).
+- **Abschnitte:** So teilst du eine Baugrube in Abschnitte, die einzeln abgerechnet werden.
+- **Ohne Bereich** rechnet Fixpunkt über die ganze Überlappung der beiden Aufnahmen.
 
 ### Material und Massenziel
 
-Das Zielscheiben-Symbol neben einem Bereich legt fest, **welches Material** dort ansteht (frei, mit Vorschlägen
-wie „Oberboden“ oder „Boden Klasse 4“) und **wie viel** bewegt werden soll – als Abtrag oder Auftrag in m³. Der
-[Überblick](erste-schritte.md#überblick-einer-baustelle) zeigt dann je Bereich, wie viel davon laut der neuesten
+Das Zielscheiben-Symbol neben einem Bereich legt fest:
+
+- **welches Material** dort ansteht (frei, mit Vorschlägen wie „Oberboden“ oder „Boden Klasse 4“),
+- **wie viel** bewegt werden soll, als Abtrag oder Auftrag in m³.
+
+Der [Überblick](baustellen-ueberblick.md) zeigt dann je Bereich, wie viel davon laut der neuesten
 Aushub-Berechnung gegen das Urgelände geschafft ist, was offen ist, und die Summen je Material.
 
-Ein Bereich um eine Halde wird mit **Zählt → Lager (Haufwerk)** zum Lager für sein Material, ohne Soll-Menge. Der
-Bestand kommt aus der [Haufwerk-Berechnung](berechnungen.md#haufwerk) je Befliegung (je Aufnahme die neueste). Der
-Überblick zeigt unter **Bestand je Material** die Summe der Lager, die Änderung zur Befliegung davor und den Stand
-– etwa „Oberboden 420 m³, +40 m³“ –, darunter den **Verlauf je Material** über alle Befliegungen. Ein Lager
-ohne neue Messung zählt im Verlauf mit seinem letzten Wert. Abtrag in der Grube und Bestand auf der Halde werden bewusst nicht
-gegeneinander gerechnet: gelöster Boden nimmt auf der Halde etwa 10–30 % mehr Raum ein.
-
 Im selben Formular stehen **LV-Position, Einheitspreis und Preiseinheit** für das Aufmaß; mehr unter
-[Abrechnung](abrechnung.md).
+[Abrechnung](abrechnung.md#1-preis-am-bereich).
+
+### Halde als Lager
+
+Ein Bereich um eine Halde wird mit **Zählt → Lager (Haufwerk)** zum Lager für sein Material, ohne Soll-Menge.
+
+- **Bestand:** aus der [Haufwerk-Berechnung](berechnungen.md#haufwerk) je Befliegung (je Aufnahme die neueste).
+- **Überblick:** **Bestand je Material** zeigt die Summe der Lager, die Änderung zur Befliegung davor und den Stand, etwa „Oberboden 420 m³, +40 m³“.
+- **Verlauf:** Darunter steht der **Verlauf je Material** über alle Befliegungen. Ein Lager ohne neue Messung zählt mit seinem letzten Wert.
+- **Grube und Halde** werden bewusst nicht gegeneinander gerechnet: Gelöster Boden nimmt auf der Halde etwa 10–30 % mehr Raum ein.
 
 ## 3. Berechnen
 

@@ -4,8 +4,10 @@ import { readFileSync } from "node:fs";
 import { docsConfig } from "@speicherstadt/docs";
 import { defineConfig } from "astro/config";
 import { footer } from "./src/footer.ts";
+import { movedAnchors } from "./src/moved-anchors.ts";
 import { nav } from "./src/nav.ts";
 import { DESCRIPTION, LANGUAGES, REPO, SITE, structuredData } from "./src/site.ts";
+import { symbols } from "./src/symbols.ts";
 
 // Die Version im Kopf: aus Cargo.toml, die „Bump version“ hebt
 const version = readFileSync(new URL("../Cargo.toml", import.meta.url), "utf8").match(
@@ -25,6 +27,8 @@ export default defineConfig(
     version,
     repo: REPO,
     nav,
+    movedAnchors,
+    symbols,
     footer,
     files: ["*.png", "*.pdf", "assets/icon.svg"],
     pictures: "screenshot*.png",

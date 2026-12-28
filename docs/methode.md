@@ -1,7 +1,7 @@
 ---
+title: "Methode und Genauigkeit der Massen"
 description: >-
-  Wie Fixpunkt Massen berechnet: Rastermethode, Bodenfilter (SMRF), Lücken, Haufwerke gegen Basisfläche,
-  Soll/Ist-Vergleich, Genauigkeit und geprüfte Ergebnisse.
+  Wie Fixpunkt Mengen rechnet: Rastermethode, Bodenfilter, Lücken und Soll/Ist, wovon die Genauigkeit abhängt und wogegen es getestet wird.
 ---
 
 # Methode und Genauigkeit

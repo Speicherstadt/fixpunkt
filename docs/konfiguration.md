@@ -1,8 +1,7 @@
 ---
+title: "Konfiguration und Reverse-Proxy"
 description: >-
-  Alle Einstellungen von Fixpunkt über Umgebungsvariablen: Datenverzeichnis, Port, erster Admin, gleichzeitige
-  Berechnungen, Upload-Grenze, Cookies hinter HTTPS, öffentliche Adresse für Passkeys, NodeODM, Kartenkacheln.
-  Reverse-Proxy mit Caddy.
+  Alle Umgebungsvariablen von Fixpunkt mit Standardwerten, der Reverse-Proxy mit Caddy oder nginx und das Koordinatensystem neuer Baustellen.
 ---
 
 # Konfiguration
@@ -28,7 +27,7 @@ Container in `/etc/fixpunkt/fixpunkt.env`.
 
 > [!NOTE]
 > Die Kartenkacheln lädt der Browser direkt vom Kachelserver. Bei OpenStreetMap sieht dieser also, welcher
-> Kartenausschnitt angezeigt wird – und damit ungefähr, wo die Baustellen liegen. Wer das nicht möchte, nimmt einen
+> Kartenausschnitt angezeigt wird – und damit ungefähr, wo die Baustellen liegen. Möchtest du das nicht, nimm einen
 > eigenen Kachelserver oder `FIXPUNKT_MAP_TILES=none`.
 
 ## Reverse-Proxy
