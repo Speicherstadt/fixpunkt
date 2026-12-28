@@ -11,8 +11,8 @@ hierher. Vor dem Start die Abschnitte lesen, die die Änderung berühren.
 
 ## Doku
 
-Die Doku liegt in `docs/` (<https://speicherstadt.github.io/fixpunkt/>), gebaut mit Zensical (`mkdocs.yml`,
-`requirements-docs.txt`, `.github/workflows/docs.yml`). Vor einer Änderung die betroffenen Seiten lesen:
+Die Doku liegt in `docs/` (<https://speicherstadt.github.io/fixpunkt/>), gebaut aus `website/` mit Astro Starlight und
+[`@speicherstadt/docs`](https://github.com/Speicherstadt/bausteine) (`.github/workflows/docs.yml`). Vor einer Änderung die betroffenen Seiten lesen:
 `architektur.md`, `methode.md`, `aushub.md`, `funktionen.md`, `roadmap.md`; für den Rechenkern
 `crates/processing/README.md`.
 
@@ -42,7 +42,6 @@ Technik und Abläufe wie in den anderen Projekten, nicht aus dem Gedächtnis:
 - `firsttris/haul`: Rust-Server mit eingebetteter UI (`crates/haul/src/ui.rs`, `build.rs`, `auth.rs`, `events.rs`,
   `db.rs`), `docker/Dockerfile`, `release.yml` (statische musl-Programmdateien), `scripts/install.sh`.
 - `firsttris/snapraid-ui`: UI mit shadcn/ui, Tailwind 4, Paraglide JS (`apps/web`).
-- `firsttris/haben`: Doku mit Zensical (`mkdocs.yml`, `requirements-docs.txt`, `.github/workflows/docs.yml`).
 
 ## Nie
 

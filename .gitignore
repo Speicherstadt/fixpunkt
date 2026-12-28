@@ -17,7 +17,6 @@ playwright-report/
 e2e/.auth/
 ui/project.inlang/cache/
 
-# Doku
-/site/
-scripts/doku-*/__pycache__/
-.cache/
+# Website aus docs/ (website/)
+website/.astro/
+website/dist/
