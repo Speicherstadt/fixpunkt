@@ -1,7 +1,7 @@
 ---
+title: "Mit Docker oder systemd installieren"
 description: >-
-  Fixpunkt installieren: Docker oder Podman mit dem Image tristanteu/fixpunkt, oder ohne Container als
-  systemd-Dienst mit install.sh. Erster Start und Einrichtung des Admins.
+  Fixpunkt auf deinem Linux-Server einrichten, mit Docker, Podman oder ohne Container als systemd-Dienst, und den ersten Zugang anlegen.
 ---
 
 # Installation
@@ -98,5 +98,5 @@ Installation ohne Klicken lässt er sich auch vorgeben: `FIXPUNKT_USER` und `FIX
 ## Drohnenbilder auswerten
 
 Die Fotos der Drohne rechnet [OpenDroneMap](https://opendronemap.org/) zur Punktwolke. Mit einem NodeODM neben
-Fixpunkt und `FIXPUNKT_NODEODM_URL` lädt man die Fotos direkt in Fixpunkt hoch, das Ergebnis landet als Aufnahme:
-[Drohnenfotos auswerten](drohnenfotos.md). Ohne NodeODM lädt man die Punktwolke aus WebODM hoch.
+Fixpunkt und `FIXPUNKT_NODEODM_URL` lädst du die Fotos direkt in Fixpunkt hoch, das Ergebnis landet als Aufnahme:
+[Drohnenfotos auswerten](drohnenfotos.md). Ohne NodeODM lädst du die Punktwolke aus WebODM hoch.

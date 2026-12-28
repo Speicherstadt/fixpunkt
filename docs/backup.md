@@ -1,7 +1,7 @@
 ---
+title: "Backup und Updates"
 description: >-
-  Fixpunkt sichern und aktualisieren: was im Datenverzeichnis liegt, Backup mit restic oder tar, Wiederherstellen,
-  Updates von Container und Programmdatei.
+  Datenverzeichnis sichern, wiederherstellen und Fixpunkt aktualisieren, als Container oder als Programmdatei, ohne Daten zu verlieren.
 ---
 
 # Backup und Updates

@@ -1,8 +1,7 @@
 ---
+title: "Punktwolken und Grenzen vorbereiten"
 description: >-
-  Daten für Fixpunkt vorbereiten: Punktwolken (LAS, LAZ, E57) und Höhenmodelle aus OpenDroneMap und Laserscannern,
-  Koordinatensystem ETRS89/UTM32,
-  Höhen DHHN2016, Abrechnungsgrenzen als GeoJSON aus QGIS.
+  Welche Punktwolken und Höhenmodelle Fixpunkt liest, was du aus OpenDroneMap nimmst und wie du Abrechnungsgrenzen aus QGIS exportierst.
 ---
 
 # Daten vorbereiten
@@ -12,9 +11,12 @@ description: >-
 | Art | Formate | Hinweise |
 |---|---|---|
 | Punktwolke | `.las`, `.laz` | auch klassifiziert (Klasse 2 = Boden); Farben und Attribute bleiben erhalten |
-| Laserscan | `.e57` | von terrestrischen und Handlaserscannern; alle Scans, Standpunkte (Pose) angewandt, Farben für die 3D-Ansicht. Scans im lokalen System mit [Passpunkten](berechnungen.md#passpunkte) ins Bezugssystem bringen |
+| Laserscan | `.e57` | alle Scans mit Standpunkten (Pose), Farben für 3D |
 | Punktwolke als Text | `.xyz`, `.txt`, `.csv`, `.pts` | Spalten `x y z`, `x y z i` (Intensität), `x y z r g b` (0–255 oder 0–1) oder wie PTS `x y z i r g b`; Trenner Leerzeichen, Tab, Komma oder Semikolon; Kopfzeile und PTS-Punktzahl erlaubt |
 | Höhenmodell | `.tif`, `.tiff` (GeoTIFF), `.asc` | einkanalig, quadratische Zellen; LZW/Deflate und Kacheln werden gelesen |
+
+E57 kommt von terrestrischen und Handlaserscannern. Scans im lokalen System bringst du mit
+[Passpunkten](berechnungen.md#passpunkte) ins Bezugssystem.
 
 ## Aus OpenDroneMap
 

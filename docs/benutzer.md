@@ -1,7 +1,7 @@
 ---
+title: "Benutzer, Rollen, Passkeys, API-Tokens"
 description: >-
-  Benutzer und Rollen in Fixpunkt: Admin, Bearbeiten, Nur lesen. Zugänge anlegen und löschen, Passwort ändern,
-  Passkeys, API-Tokens für Programme, Sicherheit der Anmeldung.
+  Zugänge für dein Team anlegen, Rollen vergeben, mit Passkey anmelden und API-Tokens für Programme erzeugen. Dazu, wie die Anmeldung schützt.
 ---
 
 # Benutzer und Rollen
@@ -22,7 +22,7 @@ API-Tokens.
 
 ## Passkeys
 
-Mit einem Passkey meldet man sich ohne Passwort an: per Fingerabdruck, Gesicht oder Geräte-PIN, mit einem
+Mit einem Passkey meldest du dich ohne Passwort an: per Fingerabdruck, Gesicht oder Geräte-PIN, mit einem
 Sicherheitsschlüssel oder über den Passwortmanager des Geräts.
 
 1. Unter **Konto → Passkeys** eine Bezeichnung eingeben (z. B. „iPhone“) und **Passkey hinzufügen**.
@@ -35,7 +35,7 @@ Passkey weiter.
 
 ## API-Tokens
 
-Für Programme und Skripte (später die iOS-App) gibt es Tokens statt Passwort:
+Für Programme und Skripte gibt es Tokens statt Passwort:
 
 1. Unter **Konto → API-Tokens** einen Zweck eingeben und **Token anlegen**.
 2. Das Token (`fxp_…`) erscheint **nur dieses eine Mal** – kopieren und sicher aufbewahren.

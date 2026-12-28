@@ -1,12 +1,12 @@
 ---
+title: "Gehostet oder mit Partner"
 description: >-
-  Fixpunkt ohne eigenen Server oder eigene IT: gehosteter Betrieb auf Anfrage oder Einrichtung und Betreuung durch
-  einen IT-Dienstleister aus dem Partnerprogramm.
+  Fixpunkt nicht selbst betreiben: gehostet auf Anfrage oder über einen IT-Dienstleister aus dem Partnerprogramm einrichten und betreuen lassen.
 ---
 
 # Gehostet oder mit Partner
 
-Diese Dokumentation beschreibt, wie man Fixpunkt selbst betreibt. Wer das nicht will, hat zwei Wege:
+Diese Dokumentation beschreibt, wie du Fixpunkt selbst betreibst. Willst du das nicht, hast du zwei Wege:
 
 - **Gehostet:** Fixpunkt gibt es auf Anfrage als gehosteten Dienst, ohne eigenen Server.
 - **Mit Partner:** IT-Dienstleister und Hoster aus dem Partnerprogramm richten Fixpunkt für ihre Kunden ein und

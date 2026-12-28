@@ -1,7 +1,7 @@
 ---
+title: "Kartierflug planen für DJI Pilot 2"
 description: >-
-  Kartierflug in Fixpunkt planen: Bahnen über einem Abrechnungsbereich aus Bodenauflösung und Überlappung,
-  als KMZ (DJI WPML) für DJI Pilot 2 auf der Matrice 4E oder Mavic 3 Enterprise.
+  Aus einem Abrechnungsbereich entstehen Flugbahnen mit Bodenauflösung und Überlappung, als KMZ für DJI Pilot 2 auf der Matrice 4E.
 ---
 
 # Flugplanung

@@ -1,8 +1,7 @@
 ---
+title: "2D- und 3D-Ansicht, Messen"
 description: >-
-  2D- und 3D-Ansicht in Fixpunkt: Höhenbild jeder Aufnahme mit Schummerung, Differenz oder Soll/Ist-Abweichung
-  darübergelegt, Gelände in 3D mit Überhöhung, messen (Punkt, Strecke, Fläche, Profil) und Abrechnungsbereiche
-  direkt im Browser zeichnen.
+  Höhenbild, Orthofoto und 3D jeder Aufnahme ansehen, Strecken, Flächen und Profile messen und Abrechnungsbereiche im Browser zeichnen.
 ---
 
 # Ansicht und Messen
@@ -26,16 +25,19 @@ Unter dem Bild stehen Ost-, Nordwert und Höhe unter dem Mauszeiger, die Farbska
 
 ## Orthofoto
 
-Hat die Aufnahme ein **Orthofoto** – das entzerrte Luftbild aus derselben Befliegung –, zeigt die Ansicht es als
-Hintergrund; unter **Hintergrund** lässt sich auf das Höhenbild umschalten. Differenz, Bereiche, Pläne und
-Markierungen liegen darüber wie gewohnt.
+Hat die Aufnahme ein **Orthofoto** (das entzerrte Luftbild aus derselben Befliegung), zeigt die Ansicht es als
+Hintergrund. Unter **Hintergrund** schaltest du auf das Höhenbild um. Differenz, Bereiche, Pläne und Markierungen
+liegen darüber wie gewohnt.
 
 ![Ansicht mit Orthofoto: Baugrube, Bagger und Fahrspuren, darüber Bereiche und Markierungen](screenshot-orthofoto.png){ width="982" height="563" loading="lazy" }
 
-Aus [Drohnenfotos](drohnenfotos.md) übernimmt Fixpunkt das Orthofoto von NodeODM selbst. Sonst im Reiter
-**Aufnahmen** in der Liste über das Bildsymbol ein GeoTIFF anhängen (RGB oder RGBA, z. B. `odm_orthophoto.tif` aus WebODM). Fixpunkt
-verkleinert es für die Ansicht auf höchstens 4096 Pixel je Seite – bei einer 100-m-Baustelle rund 2,5 cm je Pixel –
-und legt es auch dann richtig, wenn es in einer anderen UTM-Zone gerechnet wurde.
+So kommt das Orthofoto an die Aufnahme:
+
+- **Aus [Drohnenfotos](drohnenfotos.md):** Fixpunkt übernimmt es von NodeODM selbst.
+- **Sonst:** im Reiter **Aufnahmen** in der Liste über das Bildsymbol ein GeoTIFF anhängen (RGB oder RGBA, z. B. `odm_orthophoto.tif` aus WebODM).
+
+Fixpunkt verkleinert es für die Ansicht auf höchstens 4096 Pixel je Seite, bei einer 100-m-Baustelle rund 2,5 cm je
+Pixel. Es liegt auch dann richtig, wenn es in einer anderen UTM-Zone gerechnet wurde.
 
 ## Darüber anzeigen
 
@@ -76,7 +78,7 @@ Geländes der gezeigten Aufnahme.
 ## 3D
 
 **Darstellung → 3D** zeigt dasselbe Höhenraster als Gelände, mit denselben Farben: Höhenstufen oder – mit
-**Darüber anzeigen** – die Differenz bzw. Soll/Ist-Abweichung (orange: Material weg, blau: dazu). So sieht man auf
+**Darüber anzeigen** – die Differenz bzw. Soll/Ist-Abweichung (orange: Material weg, blau: dazu). So siehst du auf
 einen Blick, wo an der Sohle noch zu viel steht oder ob Böschungen sauber laufen. **Überhöhung** streckt die Höhen
 (1×, 2×, 5×), damit flache Mulden und Zentimeter-Abweichungen sichtbar werden.
 
@@ -91,13 +93,15 @@ einen Blick, wo an der Sohle noch zu viel steht oder ob Böschungen sauber laufe
 ### Punktwolke
 
 Bei Punktwolken zeigt **Darstellung in 3D → Punktwolke** die gemessenen Punkte selbst statt des daraus gerechneten
-Geländes – mit den Farben aus der Datei (Drohnen-Punktwolken aus ODM, farbige LAS/LAZ, E57 mit RGB), sonst nach
-Höhe eingefärbt. Hat die Datei eine **Intensität** (Laserscanner: LAS, E57, PTS), schaltet **Färbung** zwischen
-Farbe, Intensität (grau, die hellsten und dunkelsten 2 % abgeschnitten) und Höhe um – bei Scans ohne Kamera
-zeigt die Intensität Markierungen, Kanten und Material oft besser als die Höhe. So sieht man, was der Bodenfilter herausrechnet: Bagger, Container, Bewuchs stehen als Punkte
-über dem Gelände. Große Wolken zeigt die Ansicht gleichmäßig ausgedünnt mit höchstens einer Million Punkten.
+Geländes. So siehst du, was der Bodenfilter herausrechnet: Bagger, Container und Bewuchs stehen als Punkte über dem
+Gelände.
+
+- **Farbe:** aus der Datei (Drohnen-Punktwolken aus ODM, farbige LAS/LAZ, E57 mit RGB), sonst nach Höhe eingefärbt.
+- **Intensität:** Hat die Datei eine (Laserscanner: LAS, E57, PTS), schaltet **Färbung** zwischen Farbe, Intensität und Höhe um.
+- **Scans ohne Kamera:** Die Intensität (grau, die hellsten und dunkelsten 2 % abgeschnitten) zeigt Markierungen, Kanten und Material oft besser als die Höhe.
+- **Große Wolken** zeigt die Ansicht gleichmäßig ausgedünnt mit höchstens einer Million Punkten.
 
 ![Punktwolke der Baugrube in Farbe: Schotter, dunklere Grubensohle, der Bagger gelb über dem Gelände](screenshot-punktwolke.png){ width="982" height="591" loading="lazy" }
 
 Messen und Zeichnen bleiben in 2D, wo Strecken und Flächen sich genau setzen lassen. Große Raster werden für 3D
-ausgedünnt (höchstens 400 Stützpunkte je Seite); die 3D-Bibliothek (three.js) lädt erst beim Umschalten.
+ausgedünnt, auf höchstens 400 Stützpunkte je Seite.

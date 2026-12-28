@@ -1,7 +1,7 @@
 ---
+title: "Entwicklung, Tests und Release"
 description: >-
-  An Fixpunkt entwickeln: Voraussetzungen, bun run dev, Prüfungen wie in der CI, Testschichten von Rechenkern bis
-  E2E, Konventionen, Screenshots und Doku erneuern, Release.
+  Fixpunkt lokal bauen und starten, die Prüfungen der CI ausführen, Testschichten und Konventionen kennen, Screenshots erneuern und releasen.
 ---
 
 # Entwicklung und Tests
@@ -29,10 +29,16 @@ bun run e2e
 ```
 
 `bun run lint` führt nach Biome auch [`checks`](https://github.com/firsttris/workflows#checks) aus (Einstellungen in
-`checks.json`): Dateien über 400 Zeilen, Seiten, die `e2e/accessibility.spec.ts` nicht öffnet, und die Texte der
-Oberfläche (beide Sprachen vollständig, alle genutzt, keiner im Code), Kreise von Importen zwischen Modulen und `let`
-in der UI außerhalb der Tests. Was es schon vorher gab, steht in `.checks/`;
-neue oder gewachsene lange Funktionen meldet im Pull Request [„PR-Regeln“](mitwirken.md#automatische-pruefungen).
+`checks.json`). Gemeldet werden:
+
+- Dateien über 400 Zeilen
+- Seiten, die `e2e/accessibility.spec.ts` nicht öffnet
+- Texte der Oberfläche: beide Sprachen vollständig, alle genutzt, keiner im Code
+- Kreise von Importen zwischen Modulen
+- `let` in der UI außerhalb der Tests
+
+Was es schon vorher gab, steht in `.checks/`. Neue oder gewachsene lange Funktionen meldet im Pull Request
+[„PR-Regeln“](mitwirken.md#automatische-pruefungen).
 
 Der GAEB-Export wird gegen das offizielle Schema geprüft, sobald `GAEB_X31_XSD` darauf zeigt (braucht `xmllint`;
 die CI lädt das Schema von gaeb.de, lokal wird die Prüfung sonst übersprungen):
@@ -55,11 +61,17 @@ Abweichungen und warum:
 - **Login im Rust-Server** (argon2id, Sitzungs-Cookie, CSRF, Passkeys über `webauthn-rs`) statt Better Auth, das ein
   TypeScript-Backend voraussetzt.
 
-Clean Code, funktional: klare Namen, kleine Funktionen, Abhängigkeiten übergeben, keine Duplikate; reine Funktionen,
-Seiteneffekte an den Rändern, Fehler als Werte. Eine Datei macht eine Sache: ab ~400 Zeilen teilen, Funktionen ab
-~80 Zeilen. Kein `let` im TypeScript und JavaScript der UI (Tests ausgenommen): zuerst eine Funktion extrahieren,
-die den Wert zurückgibt, sonst `const` mit Ausdrücken, `map`/`filter`/`reduce` oder `Array.from`; Mutation über
-Umwege, etwa ein leeres `{} as …`, das später `Object.assign` oder Zuweisungen füllen, ersetzt `const` nicht.
+Clean Code, funktional:
+
+- klare Namen, kleine Funktionen, Abhängigkeiten übergeben, keine Duplikate
+- reine Funktionen, Seiteneffekte an den Rändern, Fehler als Werte
+- eine Datei macht eine Sache: ab ~400 Zeilen teilen, Funktionen ab ~80 Zeilen
+
+Kein `let` im TypeScript und JavaScript der UI (Tests ausgenommen): zuerst eine Funktion extrahieren, die den Wert
+zurückgibt, sonst `const` mit Ausdrücken, `map`/`filter`/`reduce` oder `Array.from`.
+
+Mutation über Umwege, etwa ein leeres `{} as …`, das später `Object.assign` oder Zuweisungen füllen, ersetzt `const`
+nicht.
 
 **Oberfläche:** Gestaltung wie Kontext und Belegt: Zink-Tokens als CSS-Variablen (`ui/src/styles.css`), Geist,
 eigene Komponenten im shadcn/ui-Stil auf Radix mit `cva` (`ui/src/components/ui`), lucide mit einer Linienstärke,
@@ -82,11 +94,21 @@ bun run docs:screenshots          # docs/screenshot-*.png, social-preview.png un
 cd website && bun install && bun run dev   # Doku unter http://localhost:4321/fixpunkt/
 ```
 
+### Bilder auf GitHub
+
 In GitHub nimmt **Update screenshots** die Bilder nach jedem erfolgreichen Release auf, wenn sich seit den letzten
-Bildern etwas geändert hat, das sie zeigen (`ui/`, `crates/`, die Testdaten und Aufnahmen in `e2e/`), und committet,
-was sich geändert hat; danach baut **Docs** die Seite neu. Zwischendurch: **Actions → Update screenshots → Run
-workflow** (macht immer Bilder). Das Vorschaubild des PDF-Berichts (`screenshot-pdf.png`) rendert `pdftoppm` aus poppler-utils; fehlt es
-lokal, bleibt das alte Bild. Ohne passenden Playwright-Browser: `PW_CHROMIUM_PATH=/pfad/zu/chrome bun run docs:screenshots`. Die Doku baut `website/` (Astro Starlight mit `@speicherstadt/docs`) bei einem Push auf `main`, der sie ändert, nach GitHub Pages. Jede Seite braucht eine `description:`, eine neue Seite kommt ins Menü in `website/src/nav.ts`.
+Bildern etwas geändert hat, das sie zeigen (`ui/`, `crates/`, die Testdaten und Aufnahmen in `e2e/`). Er committet,
+was sich geändert hat; danach baut **Docs** die Seite neu.
+
+- **Zwischendurch:** **Actions → Update screenshots → Run workflow** (macht immer Bilder).
+- **PDF-Vorschaubild:** `screenshot-pdf.png` rendert `pdftoppm` aus poppler-utils; fehlt es lokal, bleibt das alte Bild.
+- **Ohne passenden Playwright-Browser:** `PW_CHROMIUM_PATH=/pfad/zu/chrome bun run docs:screenshots`.
+
+### Website
+
+Die Doku baut `website/` (Astro Starlight mit `@speicherstadt/docs`) bei einem Push auf `main`, der sie ändert, nach
+GitHub Pages. Jede Seite braucht eine `description:`, eine neue Seite kommt ins Menü in `website/src/nav.ts`.
+Seiten in `docs/internals/` werden nicht veröffentlicht.
 
 ## Release
 

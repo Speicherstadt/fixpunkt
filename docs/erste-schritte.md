@@ -1,14 +1,14 @@
 ---
+title: "Erste Schritte: Baustelle anlegen"
 description: >-
-  Erste Schritte mit Fixpunkt: einrichten, anmelden, erste Baustelle anlegen, Karte der Baustellen, Sprache und
-  Farbschema wählen.
+  Ersten Zugang anlegen, Baustelle erstellen und die Reiter kennenlernen. Dazu Sprache, Farbschema und die Nutzung am Tablet oder Handy.
 ---
 
 # Erste Schritte
 
 ## Einrichten und anmelden
 
-Beim allerersten Aufruf legt man den Admin-Zugang an. Danach meldet sich jeder mit Name und Passwort an; die
+Beim allerersten Aufruf legst du den Admin-Zugang an. Danach meldet sich jeder mit Name und Passwort an; die
 Sitzung hält 30 Tage.
 
 ![Anmeldung bei Fixpunkt mit Name und Passwort](screenshot-anmeldung.png){ width="1024" height="700" }
@@ -34,7 +34,7 @@ direkt dorthin):
 
 | Reiter | Was dort steht |
 |---|---|
-| **Überblick** | Kennzahlen, Fortschritt, Massenziele, Lagerbestand, was Aufmerksamkeit braucht |
+| **Überblick** | Kennzahlen, Fortschritt, Massenziele, Lagerbestand, was Aufmerksamkeit braucht ([Überblick](baustellen-ueberblick.md)) |
 | **Aufnahmen** | Aufnahmen hochladen und prüfen, Flugdatum eintragen; aufklappbar: [Drohnenfotos auswerten](drohnenfotos.md) und [Flugplanung](flugplanung.md) |
 | **Ansicht** | Höhenbild, Orthofoto, 3D, Messen, Bereiche zeichnen ([Ansicht](ansicht.md)) |
 | **Massen** | Abrechnungsbereiche und Berechnungen: Aushub, Haufwerk, Soll/Ist, Zeitreihe, Export, Passpunkte ([Aushub berechnen](aushub.md)) |
@@ -45,47 +45,9 @@ Eine neue Baustelle öffnet im Reiter **Aufnahmen**: Den Anfang macht die Aufnah
 
 ## Überblick einer Baustelle
 
-Im ersten Reiter einer Baustelle steht, sobald es eine Aufnahme gibt, der **Überblick**:
-
-- **Aufnahmen** und wann zuletzt geflogen wurde, dazu Fotos, Notizen und Pläne;
-- **Aushub bisher**: der Abtrag der neuesten Aufnahme gegen das Urgelände (die älteste Aufnahme);
-- **Letzter Soll/Ist in Toleranz**: der Anteil der Fläche innerhalb der Toleranz beim jüngsten Vergleich;
-- **Zwangspunkte eingehalten**: jeder Zwangspunkt mit Höhe wird gegen die letzte Aufnahme geprüft, bis 3 cm
-  Abweichung gilt er als eingehalten.
-
-Darunter der **Aushub je Befliegung** als Balken – jede Aushub-Berechnung gegen das Urgelände zählt, je Aufnahme die
-neueste. Ein Klick öffnet die Berechnung. Verletzte Zwangspunkte und fehlgeschlagene Berechnungen stehen am Ende
-unter „Braucht Aufmerksamkeit“. Der Überblick aktualisiert sich von selbst, sobald eine Berechnung fertig ist.
-
-Haben Bereiche ein [Massenziel](aushub.md#material-und-massenziel), stehen sie unter **Massenziele**: erledigt
-von Soll in m³, Prozent und offen, dazu die Summe je Material. Gezählt wird die neueste Aushub-Berechnung gegen
-das Urgelände, die den Bereich enthält. Lager (Haufwerk-Bereiche) stehen unter **Bestand je Material**: Menge
-der neuesten Haufwerk-Berechnung, Änderung zur Befliegung davor und Stand, darunter der Verlauf je Material.
-
-![Überblick mit Kennzahlen, Aushub je Befliegung und dem Massenziel der Grube](screenshot-ueberblick.png)
-
-### Überblick anpassen
-
-**Anpassen** oben rechts zeigt alle Abschnitte des Überblicks: Häkchen blenden einen Abschnitt ein oder aus, die
-Pfeile verschieben ihn. Das gilt für dich und diese Baustelle – jeder im Team stellt sich seinen Überblick selbst
-zusammen, auch mit der Rolle „Nur lesen“. Gespeichert wird sofort; **Zurücksetzen** stellt die Grundeinstellung
-wieder her.
-
-![Überblick anpassen: Abschnitte mit Häkchen und Pfeilen](screenshot-ueberblick-anpassen.png)
-
-### Bericht zusammenstellen
-
-**Bericht** oben im Überblick stellt einen eigenen PDF-Bericht der Baustelle zusammen: Titel (z. B.
-„Wochenbericht KW 47“), optional die Firma, die ihn erstellt, und die Bausteine in beliebiger Reihenfolge –
-Kennzahlen, Aushub je Befliegung, Massenziele, Lagerbestand und Verlauf je Material, letzter Soll/Ist-Vergleich,
-was Aufmerksamkeit braucht, Zwangspunkte, Leitungen, Notizen und Fotos. Der Bericht zeigt den Stand beim
-Herunterladen; die Auswahl merkt sich der Browser für das nächste Mal.
-
-![Bericht zusammenstellen: Titel, Firma, Bausteine mit Häkchen und Pfeilen](screenshot-bericht-zusammenstellen.png)
-
-[![Seite 1 eines eigenen Berichts: Kennzahlen, Aushub je Befliegung, Massenziele, Soll/Ist, Zwangspunkte, Notizen](screenshot-pdf-baustellenbericht.png){ width="910" height="1287" loading="lazy" }](beispiel-baustellenbericht.pdf)
-
-[Beispiel herunterladen (PDF)](beispiel-baustellenbericht.pdf)
+Sobald es eine Aufnahme gibt, steht im ersten Reiter der [Überblick](baustellen-ueberblick.md): Kennzahlen,
+Fortschritt, Massenziele und Bestand. Von dort lädst du auch den
+[PDF-Bericht der Baustelle](baustellen-ueberblick.md#bericht-zusammenstellen).
 
 Weiter geht es mit [Aushub berechnen](aushub.md).
 
@@ -93,7 +55,7 @@ Weiter geht es mit [Aushub berechnen](aushub.md).
 
 Unter **Konto** lassen sich Sprache (Deutsch, Englisch) und Farbschema (hell, dunkel, wie das Gerät) wählen; beides
 gilt für dieses Gerät. Ohne Wahl folgt Fixpunkt der Sprache des Browsers und dem Farbschema des Geräts. Dort
-ändert man auch das eigene Passwort.
+änderst du auch dein Passwort.
 
 ## Am Tablet oder Handy
 
