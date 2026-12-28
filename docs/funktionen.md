@@ -1,14 +1,12 @@
 ---
+title: "Funktionsumfang"
 description: >-
-  Funktionsumfang von Fixpunkt: Daten hochladen, Drohnenfotos auswerten, Flug planen, ansehen und messen,
-  Aushub, Haufwerk, Soll/Ist, Massenziele und Lagerbestand, Abrechnung mit Lieferscheinen und GAEB X31, Dokumentation,
-  Berichte, Export und Betrieb.
+  Alles, was Fixpunkt kann, auf einer Seite: Daten, Ansicht, Massen, Abrechnung, Soll/Ist, Dokumentation, Berichte, Export und Betrieb.
 ---
 
 # Funktionsumfang
 
-Alles, was Fixpunkt heute kann, auf einer Seite – mit Verweis auf die ausführliche Beschreibung. Was noch kommt,
-steht in der [Roadmap](roadmap.md).
+Alles, was Fixpunkt heute kann, auf einer Seite – mit Verweis auf die ausführliche Beschreibung.
 
 ## Daten hereinholen
 
@@ -76,7 +74,7 @@ steht in der [Roadmap](roadmap.md).
 ## Überblick und Berichte
 
 - **Überblick** je Baustelle: Kennzahlen, Aushub je Befliegung, Massenziele, Lagerbestand und Verlauf, was
-  Aufmerksamkeit braucht – von jedem selbst zusammengestellt ([Erste Schritte](erste-schritte.md#überblick-einer-baustelle))
+  Aufmerksamkeit braucht – von jedem selbst zusammengestellt ([Überblick einer Baustelle](baustellen-ueberblick.md))
 - **PDF-Berichte:** Mengenbericht mit Karte, Haufwerk, Soll/Ist, Zeitreihe, Dokumentation mit Fotos, Plan/Ist und
   ein eigener Bericht aus Bausteinen
 - **Aufmaßblatt** je Abrechnungszeitraum

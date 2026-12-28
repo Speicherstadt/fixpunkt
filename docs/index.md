@@ -1,9 +1,7 @@
 ---
-title: Aufmaß und Baustellendokumentation aus Drohnenflügen
+title: Aufmaß aus Drohnenflügen, selbst gehostet
 description: >-
-  Fixpunkt rechnet aus Drohnenflügen Aushub, Auftrag und Haufwerke je Abrechnungsbereich, erstellt das Aufmaß
-  mit Preisen, Lieferscheinen und GAEB X31 und dokumentiert die Baustelle – selbst gehostet, eine Programmdatei,
-  ETRS89/UTM32. Ein Rundgang in Bildern.
+  Aushub, Aufmaß und Baustellendokumentation aus Drohnenflügen: Fixpunkt rechnet die Mengen je Bereich auf deinem Server.
 image: social-preview.png
 hide:
   - navigation
@@ -23,7 +21,7 @@ hide:
 Urgelände und liefert die Massen je Abrechnungsbereich – mit Bagger und Bewuchs herausgerechnet. Auf deinem
 Server, als eine einzige Programmdatei.</p>
 
-[Rundgang starten](#rundgang){ .md-button .md-button--primary } [Installieren](installation.md){ .md-button } [So wird gerechnet](methode.md){ .md-button }
+[Installieren](installation.md){ .md-button .md-button--primary } [Dokumentation](ueberblick.md){ .md-button } [Rundgang](#rundgang){ .md-button }
 
 <p class="showcase-hinweis">Fixpunkt ist in der ersten Phase: vor der Abrechnung mit Lieferscheinen oder Aufmaß plausibilisieren.</p>
 
@@ -163,6 +161,7 @@ lesbar – auch draußen, hell oder dunkel.
 **Bodenfilter**
 
 Bagger, Container und Bewuchs werden aus der Punktwolke entfernt; darunter wird das Gelände ergänzt, wo gemessen wurde.
+[So wird gerechnet](methode.md)
 </div>
 <div markdown>
 **Amtliche Koordinaten**
@@ -183,6 +182,6 @@ Volumen gegen Kegel- und Pyramidenstumpfformel, 4 Mio. Punkte in Sekunden, Tests
 
 <div class="showcase-center" markdown>
 
-[Installieren](installation.md){ .md-button .md-button--primary } [Funktionsumfang](funktionen.md){ .md-button } [Quellcode auf GitHub](https://github.com/Speicherstadt/fixpunkt){ .md-button }
+[Installieren](installation.md){ .md-button .md-button--primary } [Dokumentation](ueberblick.md){ .md-button } [Quellcode auf GitHub](https://github.com/Speicherstadt/fixpunkt){ .md-button }
 
 </div>

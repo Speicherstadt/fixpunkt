@@ -97,5 +97,5 @@ geneigtem Gelände, Höhenlinien eines Kegels (Kreisumfang), Rundreisen für LAS
 ## Nicht im Rechenkern
 
 Im Server (`crates/server`): NodeODM-Anbindung, PDF-Berichte, DXF-Pläne. Noch offen
-([Roadmap](https://speicherstadt.github.io/fixpunkt/roadmap.html)): Kacheln für sehr große Punktwolken im
+([Roadmap](https://github.com/Speicherstadt/fixpunkt/blob/main/docs/internals/roadmap.md)): Kacheln für sehr große Punktwolken im
 Browser und der abschnittsweise Ausgleich der iPhone-Trajektorie für die iOS-App.

@@ -149,7 +149,7 @@ Punktwolke aus WebODM hoch.
 
 Alles auf einen Blick im [Funktionsumfang](https://speicherstadt.github.io/fixpunkt/funktionen.html); die
 iPhone-App mit RTK-Rover für Leitungsgräben und die Erprobung auf echten Baustellen stehen in der
-[Roadmap](https://speicherstadt.github.io/fixpunkt/roadmap.html), die nötigen Geräte unter
+[Roadmap](https://github.com/Speicherstadt/fixpunkt/blob/main/docs/internals/roadmap.md), die nötigen Geräte unter
 [Geräte](https://speicherstadt.github.io/fixpunkt/geraete.html).
 </details>
 
@@ -172,7 +172,7 @@ ETRS89/UTM Zone 32 (EPSG:25832) als Standard, andere UTM-Zonen auf der Kommandoz
 Alles im Detail, mit Suche: **https://speicherstadt.github.io/fixpunkt/**. Zum Einstieg
 [Erste Schritte](https://speicherstadt.github.io/fixpunkt/erste-schritte.html) und [Geräte](https://speicherstadt.github.io/fixpunkt/geraete.html), zum Betrieb
 [Backup und Updates](https://speicherstadt.github.io/fixpunkt/backup.html), zum Hintergrund [Methode und Genauigkeit](https://speicherstadt.github.io/fixpunkt/methode.html),
-zum Stand die [Roadmap](https://speicherstadt.github.io/fixpunkt/roadmap.html).
+zum Stand die [Roadmap](https://github.com/Speicherstadt/fixpunkt/blob/main/docs/internals/roadmap.md).
 
 ## Entwicklung
 
