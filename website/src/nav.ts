@@ -22,7 +22,7 @@ export const nav: Nav = [
       ["berechnungen", "Haufwerk, Soll/Ist, Export"],
       ["ansicht", "Ansicht, 3D und Messen"],
       ["baustellen-ueberblick", "Baustellen-Überblick"],
-      ["dokumentation", "Dokumentation"],
+      ["dokumentation", "Baustelle dokumentieren"],
       ["plaene", "Pläne (DXF)"],
     ],
   },
