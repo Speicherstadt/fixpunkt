@@ -28,7 +28,7 @@ pub fn center(boxes: &[BBox]) -> Option<(f64, f64)> {
         u.extend(b.min_x, b.min_y);
         u.extend(b.max_x, b.max_y);
     }
-    (!u.is_empty()).then(|| ((u.min_x + u.max_x) / 2.0, (u.min_y + u.max_y) / 2.0))
+    (!u.is_empty()).then_some(((u.min_x + u.max_x) / 2.0, (u.min_y + u.max_y) / 2.0))
 }
 
 /// UTM-Koordinate → [Breite, Länge] in Grad; `None` außerhalb von UTM oder bei unsinnigen Werten
