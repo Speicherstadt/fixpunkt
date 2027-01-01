@@ -25,7 +25,7 @@ flate2 = "1.1.11"
 futures = "0.3.34"
 hex = "0.4.3"
 mime_guess = "2.0.5"
-pdf-writer = "0.15.0"
+pdf-writer = "0.16.0"
 rand = "0.10"
 reqwest = { version = "0.13.5", default-features = false, features = ["rustls-no-provider", "json", "multipart", "stream"] }
 # TLS für NodeODM über HTTPS mit ring statt aws-lc (braucht kein cmake im musl-Build)
@@ -51,7 +51,7 @@ webauthn-rs = "0.6.2"
 [dev-dependencies]
 e57 = "0.11.13"
 http-body-util = "0.1.5"
-lopdf = "0.47.0"
+lopdf = "0.48.0"
 tempfile = "3.27.0"
 tower = { version = "0.5", features = ["util"] }
 
