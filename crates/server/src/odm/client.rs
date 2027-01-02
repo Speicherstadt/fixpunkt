@@ -65,6 +65,9 @@ pub struct NodeOdm {
 fn install_crypto() {
     static ONCE: Once = Once::new();
     ONCE.call_once(|| {
+        // Seit rustls 0.23.48 als veraltet markiert, weil ring keine Post-Quanten-Verfahren kann;
+        // der Ersatz aws-lc bräuchte cmake (siehe oben)
+        #[allow(deprecated)]
         let _ = rustls::crypto::ring::default_provider().install_default();
     });
 }
